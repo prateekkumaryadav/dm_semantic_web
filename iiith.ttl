@@ -1,0 +1,1787 @@
+@prefix iiith: <http://www.semanticweb.org/iiith#> .
+@prefix mowl: <http://www.semanticweb.org/mowl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.semanticweb.org/iiith> a owl:Ontology ;
+    rdfs:label "IIIT Hyderabad Ontology" ;
+    rdfs:comment "Ontology for IIIT Hyderabad containing institutional data including departments, faculty, programs, courses, research centres, events and facilities." ;
+    owl:imports <http://www.semanticweb.org/mowl> ;
+    owl:versionInfo "1.0" .
+
+iiith:IIIT_Hyderabad a mowl:h_Institution,
+        owl:NamedIndividual ;
+    rdfs:label "International Institute of Information Technology, Hyderabad" ;
+    mowl:h_abbreviation "IIIT-H" ;
+    mowl:h_affiliation "Deemed to be University (under Section 3 of UGC Act 1956)" ;
+    mowl:h_campusArea "66 acres" ;
+    mowl:h_directorOf iiith:Faculty_P_J_Narayanan ;
+    mowl:h_establishedYear "1998"^^xsd:gYear ;
+    mowl:h_hasDepartment iiith:Dept_Center_for_VLSI_and_Embedded_Systems_Technology,
+        iiith:Dept_Cognitive_Science,
+        iiith:Dept_Computer_Science_and_Engineering,
+        iiith:Dept_Electronics_and_Communication_Engineering,
+        iiith:Dept_Exact_Humanities,
+        iiith:Dept_Language_Technologies_Research_Centre,
+        iiith:Dept_Mathematics ;
+    mowl:h_hasEvent iiith:Event_E_Summit,
+        iiith:Event_Felicity,
+        iiith:Event_Freshman_Orientation,
+        iiith:Event_Placement_Drive,
+        iiith:Event_R_D_Showcase,
+        iiith:Event_Tech_Talks_Series ;
+    mowl:h_hasFacility iiith:Facility_CIE_Centre_for_Innovation_and_Entrepreneurship,
+        iiith:Facility_Central_Library,
+        iiith:Facility_Health_Centre,
+        iiith:Facility_Himalaya_Building,
+        iiith:Facility_Sports_Complex,
+        iiith:Facility_T_Hub_nearby,
+        iiith:Facility_Vindhya_Building ;
+    mowl:h_hasFaculty iiith:Faculty_Abhijit_Sen,
+        iiith:Faculty_Aftab_M_Hussain,
+        iiith:Faculty_Anoop_M_Namboodiri,
+        iiith:Faculty_Avinash_Sharma,
+        iiith:Faculty_Bapi_Raju_Surampudi,
+        iiith:Faculty_C_V_Jawahar,
+        iiith:Faculty_Charu_Sharma,
+        iiith:Faculty_Dinesh_Babu_Jayagopi,
+        iiith:Faculty_Dipti_Misra_Sharma,
+        iiith:Faculty_Girish_Varma,
+        iiith:Faculty_Indranil_Chakrabarty,
+        iiith:Faculty_K_Sri_Rama_Murthy,
+        iiith:Faculty_Kamal_Karlapalem,
+        iiith:Faculty_Kamalakar_Karlapalem,
+        iiith:Faculty_Kannan_Srinathan,
+        iiith:Faculty_Kavita_Vemuri,
+        iiith:Faculty_Kiran_Kumar_Kuchi,
+        iiith:Faculty_Linga_Reddy_Cenkeramaddi,
+        iiith:Faculty_Makarand_Tapaswi,
+        iiith:Faculty_Manish_Shrivastava,
+        iiith:Faculty_Manohar_Kaul,
+        iiith:Faculty_Mohammed_Abdul_Qadeer,
+        iiith:Faculty_Nita_Parekh,
+        iiith:Faculty_P_J_Narayanan,
+        iiith:Faculty_Pavan_Kumar_Anasosalu,
+        iiith:Faculty_Ponnurangam_Kumaraguru,
+        iiith:Faculty_Praveen_Paruchuri,
+        iiith:Faculty_Radhika_Mamidi,
+        iiith:Faculty_Raj_Reddy,
+        iiith:Faculty_Ramesh_Loganathan,
+        iiith:Faculty_Renu_John,
+        iiith:Faculty_Sachin_Chaudhari,
+        iiith:Faculty_Sachin_Lodha,
+        iiith:Faculty_Saikrishna_Rajagopal,
+        iiith:Faculty_Santosh_Kumar_Vishvakarma,
+        iiith:Faculty_Shourya_Roy,
+        iiith:Faculty_Shreyas_Sen,
+        iiith:Faculty_Srijith_P_K,
+        iiith:Faculty_Suresh_Purini,
+        iiith:Faculty_Syed_Iqbal,
+        iiith:Faculty_Vasudeva_Varma,
+        iiith:Faculty_Venkatesh_Choppella,
+        iiith:Faculty_Vikram_Pudi,
+        iiith:Faculty_Vineet_Gandhi,
+        iiith:Faculty_Vishal_Patel,
+        iiith:Faculty_Viswanath_Gunturi ;
+    mowl:h_hasProgram iiith:Program_B_Tech_Hons_in_CSE,
+        iiith:Program_B_Tech_Hons_in_ECE,
+        iiith:Program_B_Tech_MS_Dual_Degree_in_CSE,
+        iiith:Program_B_Tech_MS_Dual_Degree_in_ECE,
+        iiith:Program_B_Tech_in_Computer_Science_and_Engineering,
+        iiith:Program_B_Tech_in_Electronics_and_Communication_Engineering,
+        iiith:Program_MS_by_Research_in_Cognitive_Science,
+        iiith:Program_MS_by_Research_in_Computational_Linguistics,
+        iiith:Program_MS_by_Research_in_Computer_Science,
+        iiith:Program_MS_by_Research_in_Electronics_and_Communication,
+        iiith:Program_MS_by_Research_in_Exact_Humanities,
+        iiith:Program_M_Tech_in_Computer_Science_PGSSP_CEEP,
+        iiith:Program_M_Tech_in_Computer_Science_and_Engineering,
+        iiith:Program_M_Tech_in_Electronics_and_Communication_Engineering,
+        iiith:Program_PhD_in_Cognitive_Science,
+        iiith:Program_PhD_in_Computational_Linguistics,
+        iiith:Program_PhD_in_Computer_Science_and_Engineering,
+        iiith:Program_PhD_in_Electronics_and_Communication_Engineering,
+        iiith:Program_PhD_in_Exact_Humanities,
+        iiith:Program_PhD_in_Mathematics ;
+    mowl:h_hasResearchCentre iiith:Centre_CCNSB,
+        iiith:Centre_CDE,
+        iiith:Centre_CSTAR,
+        iiith:Centre_CVEST,
+        iiith:Centre_CVIT,
+        iiith:Centre_IIIT_H,
+        iiith:Centre_KCIS,
+        iiith:Centre_LTRC,
+        iiith:Centre_MLL,
+        iiith:Centre_PreCog,
+        iiith:Centre_RRC,
+        iiith:Centre_SCRC,
+        iiith:Centre_SERC,
+        iiith:Centre_SPCRC ;
+    mowl:h_institutionName "International Institute of Information Technology, Hyderabad" ;
+    mowl:h_institutionType "Deemed University" ;
+    mowl:h_location "Gachibowli, Hyderabad, Telangana, India" ;
+    mowl:h_motto "Seek the truth and the truth shall set you free" ;
+    mowl:h_phone "+91-40-6653-1000" ;
+    mowl:h_pincode "500032" ;
+    mowl:h_ranking "Among top engineering institutes in India (NIRF)" ;
+    mowl:h_website "https://www.iiit.ac.in"^^xsd:anyURI .
+
+mowl:h_abbreviation a owl:DatatypeProperty ;
+    rdfs:label "h_abbreviation" ;
+    rdfs:comment "Abbreviation / short name" ;
+    rdfs:range xsd:string .
+
+mowl:h_affiliation a owl:DatatypeProperty ;
+    rdfs:label "h_affiliation" ;
+    rdfs:comment "Affiliation details" ;
+    rdfs:range xsd:string .
+
+mowl:h_belongsToDepartment a owl:ObjectProperty ;
+    rdfs:label "h_belongsToDepartment" ;
+    rdfs:comment "Faculty belongs to a department" ;
+    rdfs:domain mowl:h_Faculty ;
+    rdfs:range mowl:h_Department .
+
+mowl:h_campusArea a owl:DatatypeProperty ;
+    rdfs:label "h_campusArea" ;
+    rdfs:comment "Campus area in acres" ;
+    rdfs:range xsd:string .
+
+mowl:h_centreAbbreviation a owl:DatatypeProperty ;
+    rdfs:label "h_centreAbbreviation" ;
+    rdfs:comment "Abbreviation of the research centre" ;
+    rdfs:range xsd:string .
+
+mowl:h_centreName a owl:DatatypeProperty ;
+    rdfs:label "h_centreName" ;
+    rdfs:comment "Name of the research centre" ;
+    rdfs:range xsd:string .
+
+mowl:h_centreURL a owl:DatatypeProperty ;
+    rdfs:label "h_centreURL" ;
+    rdfs:comment "URL of the research centre" ;
+    rdfs:range xsd:anyURI .
+
+mowl:h_courseCode a owl:DatatypeProperty ;
+    rdfs:label "h_courseCode" ;
+    rdfs:comment "Course code" ;
+    rdfs:range xsd:string .
+
+mowl:h_courseLevel a owl:DatatypeProperty ;
+    rdfs:label "h_courseLevel" ;
+    rdfs:comment "Level: Undergraduate or Postgraduate" ;
+    rdfs:range xsd:string .
+
+mowl:h_courseName a owl:DatatypeProperty ;
+    rdfs:label "h_courseName" ;
+    rdfs:comment "Name of the course" ;
+    rdfs:range xsd:string .
+
+mowl:h_courseType a owl:DatatypeProperty ;
+    rdfs:label "h_courseType" ;
+    rdfs:comment "Type: Core or Elective" ;
+    rdfs:range xsd:string .
+
+mowl:h_credits a owl:DatatypeProperty ;
+    rdfs:label "h_credits" ;
+    rdfs:comment "Number of credits" ;
+    rdfs:range xsd:integer .
+
+mowl:h_departmentAbbreviation a owl:DatatypeProperty ;
+    rdfs:label "h_departmentAbbreviation" ;
+    rdfs:comment "Abbreviation of the department" ;
+    rdfs:range xsd:string .
+
+mowl:h_departmentDescription a owl:DatatypeProperty ;
+    rdfs:label "h_departmentDescription" ;
+    rdfs:comment "Description of the department" ;
+    rdfs:range xsd:string .
+
+mowl:h_departmentName a owl:DatatypeProperty ;
+    rdfs:label "h_departmentName" ;
+    rdfs:comment "Name of the department" ;
+    rdfs:range xsd:string .
+
+mowl:h_departmentURL a owl:DatatypeProperty ;
+    rdfs:label "h_departmentURL" ;
+    rdfs:comment "Department website URL" ;
+    rdfs:range xsd:anyURI .
+
+mowl:h_description a owl:DatatypeProperty ;
+    rdfs:label "h_description" ;
+    rdfs:comment "Description" ;
+    rdfs:range xsd:string .
+
+mowl:h_designation a owl:DatatypeProperty ;
+    rdfs:label "h_designation" ;
+    rdfs:comment "Academic designation / title" ;
+    rdfs:range xsd:string .
+
+mowl:h_directedBy a owl:ObjectProperty ;
+    rdfs:label "h_directedBy" ;
+    rdfs:comment "Research centre is directed by a faculty member" ;
+    rdfs:domain mowl:h_ResearchCentre ;
+    rdfs:range mowl:h_Faculty .
+
+mowl:h_directorOf a owl:ObjectProperty ;
+    rdfs:label "h_directorOf" ;
+    rdfs:comment "Director of the institution" ;
+    rdfs:domain mowl:h_Institution ;
+    rdfs:range mowl:h_Faculty .
+
+mowl:h_email a owl:DatatypeProperty ;
+    rdfs:label "h_email" ;
+    rdfs:comment "Email address" ;
+    rdfs:range xsd:string .
+
+mowl:h_establishedYear a owl:DatatypeProperty ;
+    rdfs:label "h_establishedYear" ;
+    rdfs:comment "Year the institution was established" ;
+    rdfs:range xsd:gYear .
+
+mowl:h_eventName a owl:DatatypeProperty ;
+    rdfs:label "h_eventName" ;
+    rdfs:comment "Name of the event" ;
+    rdfs:range xsd:string .
+
+mowl:h_eventType a owl:DatatypeProperty ;
+    rdfs:label "h_eventType" ;
+    rdfs:comment "Type of event/facility" ;
+    rdfs:range xsd:string .
+
+mowl:h_facultyName a owl:DatatypeProperty ;
+    rdfs:label "h_facultyName" ;
+    rdfs:comment "Name of the faculty member" ;
+    rdfs:range xsd:string .
+
+mowl:h_frequency a owl:DatatypeProperty ;
+    rdfs:label "h_frequency" ;
+    rdfs:comment "Frequency of occurrence" ;
+    rdfs:range xsd:string .
+
+mowl:h_hasCourse a owl:ObjectProperty ;
+    rdfs:label "h_hasCourse" ;
+    rdfs:comment "Department offers a course" ;
+    rdfs:domain mowl:h_Department ;
+    rdfs:range mowl:h_Course .
+
+mowl:h_hasDepartment a owl:ObjectProperty ;
+    rdfs:label "h_hasDepartment" ;
+    rdfs:comment "Institution has a department" ;
+    rdfs:domain mowl:h_Institution ;
+    rdfs:range mowl:h_Department .
+
+mowl:h_hasEvent a owl:ObjectProperty ;
+    rdfs:label "h_hasEvent" ;
+    rdfs:comment "Institution organizes an event" ;
+    rdfs:domain mowl:h_Institution ;
+    rdfs:range mowl:h_Event .
+
+mowl:h_hasFacility a owl:ObjectProperty ;
+    rdfs:label "h_hasFacility" ;
+    rdfs:comment "Institution has a facility" ;
+    rdfs:domain mowl:h_Institution ;
+    rdfs:range mowl:h_Facility .
+
+mowl:h_hasFaculty a owl:ObjectProperty ;
+    rdfs:label "h_hasFaculty" ;
+    rdfs:comment "Institution employs a faculty member" ;
+    rdfs:domain mowl:h_Institution ;
+    rdfs:range mowl:h_Faculty .
+
+mowl:h_hasProgram a owl:ObjectProperty ;
+    rdfs:label "h_hasProgram" ;
+    rdfs:comment "Institution offers a program" ;
+    rdfs:domain mowl:h_Institution ;
+    rdfs:range mowl:h_Program .
+
+mowl:h_hasResearchCentre a owl:ObjectProperty ;
+    rdfs:label "h_hasResearchCentre" ;
+    rdfs:comment "Institution has a research centre" ;
+    rdfs:domain mowl:h_Institution ;
+    rdfs:range mowl:h_ResearchCentre .
+
+mowl:h_headedBy a owl:ObjectProperty ;
+    rdfs:label "h_headedBy" ;
+    rdfs:comment "Department is headed by a faculty member" ;
+    rdfs:domain mowl:h_Department ;
+    rdfs:range mowl:h_Faculty .
+
+mowl:h_institutionName a owl:DatatypeProperty ;
+    rdfs:label "h_institutionName" ;
+    rdfs:comment "Name of the institution" ;
+    rdfs:range xsd:string .
+
+mowl:h_institutionType a owl:DatatypeProperty ;
+    rdfs:label "h_institutionType" ;
+    rdfs:comment "Type of institution (University, Deemed, etc.)" ;
+    rdfs:range xsd:string .
+
+mowl:h_location a owl:DatatypeProperty ;
+    rdfs:label "h_location" ;
+    rdfs:comment "Location / address" ;
+    rdfs:range xsd:string .
+
+mowl:h_motto a owl:DatatypeProperty ;
+    rdfs:label "h_motto" ;
+    rdfs:comment "Motto of the institution" ;
+    rdfs:range xsd:string .
+
+mowl:h_offeredByDepartment a owl:ObjectProperty ;
+    rdfs:label "h_offeredByDepartment" ;
+    rdfs:comment "Program is offered by a department" ;
+    rdfs:domain mowl:h_Program ;
+    rdfs:range mowl:h_Department .
+
+mowl:h_phone a owl:DatatypeProperty ;
+    rdfs:label "h_phone" ;
+    rdfs:comment "Contact phone number" ;
+    rdfs:range xsd:string .
+
+mowl:h_pincode a owl:DatatypeProperty ;
+    rdfs:label "h_pincode" ;
+    rdfs:comment "Postal pin code" ;
+    rdfs:range xsd:string .
+
+mowl:h_profileURL a owl:DatatypeProperty ;
+    rdfs:label "h_profileURL" ;
+    rdfs:comment "URL to faculty profile page" ;
+    rdfs:range xsd:anyURI .
+
+mowl:h_programDuration a owl:DatatypeProperty ;
+    rdfs:label "h_programDuration" ;
+    rdfs:comment "Duration of the program" ;
+    rdfs:range xsd:string .
+
+mowl:h_programLevel a owl:DatatypeProperty ;
+    rdfs:label "h_programLevel" ;
+    rdfs:comment "Level: Undergraduate, Postgraduate, Doctoral" ;
+    rdfs:range xsd:string .
+
+mowl:h_programName a owl:DatatypeProperty ;
+    rdfs:label "h_programName" ;
+    rdfs:comment "Name of the program" ;
+    rdfs:range xsd:string .
+
+mowl:h_programType a owl:DatatypeProperty ;
+    rdfs:label "h_programType" ;
+    rdfs:comment "Type: B.Tech, M.Tech, PhD, etc." ;
+    rdfs:range xsd:string .
+
+mowl:h_ranking a owl:DatatypeProperty ;
+    rdfs:label "h_ranking" ;
+    rdfs:comment "Rankings information" ;
+    rdfs:range xsd:string .
+
+mowl:h_researchAreas a owl:DatatypeProperty ;
+    rdfs:label "h_researchAreas" ;
+    rdfs:comment "Research areas / interests" ;
+    rdfs:range xsd:string .
+
+mowl:h_researchFocus a owl:DatatypeProperty ;
+    rdfs:label "h_researchFocus" ;
+    rdfs:comment "Focus areas of the research centre" ;
+    rdfs:range xsd:string .
+
+mowl:h_taughtInDepartment a owl:ObjectProperty ;
+    rdfs:label "h_taughtInDepartment" ;
+    rdfs:comment "Course is taught in a department" ;
+    rdfs:domain mowl:h_Course ;
+    rdfs:range mowl:h_Department .
+
+mowl:h_website a owl:DatatypeProperty ;
+    rdfs:label "h_website" ;
+    rdfs:comment "Official website URL" ;
+    rdfs:range xsd:anyURI .
+
+iiith:Centre_CCNSB a mowl:h_ResearchCentre,
+        owl:NamedIndividual ;
+    rdfs:label "Centre for Computational Natural Sciences and Bioinformatics" ;
+    mowl:h_centreAbbreviation "CCNSB" ;
+    mowl:h_centreName "Centre for Computational Natural Sciences and Bioinformatics" ;
+    mowl:h_centreURL "https://www.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_directedBy iiith:Faculty_Nita_Parekh ;
+    mowl:h_researchFocus "Bioinformatics, Computational Biology" .
+
+iiith:Centre_CDE a mowl:h_ResearchCentre,
+        owl:NamedIndividual ;
+    rdfs:label "Centre for Data Engineering" ;
+    mowl:h_centreAbbreviation "CDE" ;
+    mowl:h_centreName "Centre for Data Engineering" ;
+    mowl:h_centreURL "https://www.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_directedBy iiith:Faculty_Vikram_Pudi ;
+    mowl:h_researchFocus "Data Mining, Big Data, Databases" .
+
+iiith:Centre_CSTAR a mowl:h_ResearchCentre,
+        owl:NamedIndividual ;
+    rdfs:label "Centre for Security, Theory and Algorithms" ;
+    mowl:h_centreAbbreviation "CSTAR" ;
+    mowl:h_centreName "Centre for Security, Theory and Algorithms" ;
+    mowl:h_centreURL "https://www.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_directedBy iiith:Faculty_Kannan_Srinathan ;
+    mowl:h_researchFocus "Cryptography, Security, Algorithms" .
+
+iiith:Centre_CVEST a mowl:h_ResearchCentre,
+        owl:NamedIndividual ;
+    rdfs:label "Centre for VLSI and Embedded Systems" ;
+    mowl:h_centreAbbreviation "CVEST" ;
+    mowl:h_centreName "Centre for VLSI and Embedded Systems" ;
+    mowl:h_centreURL "https://www.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_researchFocus "VLSI Design, Embedded Systems, SoC Design" .
+
+iiith:Centre_CVIT a mowl:h_ResearchCentre,
+        owl:NamedIndividual ;
+    rdfs:label "Centre for Visual Information Technology" ;
+    mowl:h_centreAbbreviation "CVIT" ;
+    mowl:h_centreName "Centre for Visual Information Technology" ;
+    mowl:h_centreURL "https://cvit.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_directedBy iiith:Faculty_C_V_Jawahar ;
+    mowl:h_researchFocus "Computer Vision, Machine Learning, Image Processing" .
+
+iiith:Centre_IIIT_H a mowl:h_ResearchCentre,
+        owl:NamedIndividual ;
+    rdfs:label "International Institute of Information Technology" ;
+    mowl:h_centreAbbreviation "IIIT-H" ;
+    mowl:h_centreName "International Institute of Information Technology" ;
+    mowl:h_centreURL "https://www.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_directedBy iiith:Faculty_P_J_Narayanan ;
+    mowl:h_researchFocus "Overall Administration" .
+
+iiith:Centre_KCIS a mowl:h_ResearchCentre,
+        owl:NamedIndividual ;
+    rdfs:label "Kohli Centre on Intelligent Systems" ;
+    mowl:h_centreAbbreviation "KCIS" ;
+    mowl:h_centreName "Kohli Centre on Intelligent Systems" ;
+    mowl:h_centreURL "https://kcis.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_researchFocus "Artificial Intelligence, Robotics, Autonomous Systems" .
+
+iiith:Centre_LTRC a mowl:h_ResearchCentre,
+        owl:NamedIndividual ;
+    rdfs:label "Language Technologies Research Centre" ;
+    mowl:h_centreAbbreviation "LTRC" ;
+    mowl:h_centreName "Language Technologies Research Centre" ;
+    mowl:h_centreURL "https://ltrc.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_directedBy iiith:Faculty_Dipti_Misra_Sharma ;
+    mowl:h_researchFocus "NLP, Computational Linguistics, Machine Translation" .
+
+iiith:Centre_MLL a mowl:h_ResearchCentre,
+        owl:NamedIndividual ;
+    rdfs:label "Machine Learning Lab" ;
+    mowl:h_centreAbbreviation "MLL" ;
+    mowl:h_centreName "Machine Learning Lab" ;
+    mowl:h_centreURL "https://mll.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_researchFocus "Machine Learning, Deep Learning, Statistical Learning" .
+
+iiith:Centre_PreCog a mowl:h_ResearchCentre,
+        owl:NamedIndividual ;
+    rdfs:label "Precog - Privacy and Security Research" ;
+    mowl:h_centreAbbreviation "PreCog" ;
+    mowl:h_centreName "Precog - Privacy and Security Research" ;
+    mowl:h_centreURL "https://precog.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_directedBy iiith:Faculty_Ponnurangam_Kumaraguru ;
+    mowl:h_researchFocus "Privacy, Security, Social Computing, Online Safety" .
+
+iiith:Centre_RRC a mowl:h_ResearchCentre,
+        owl:NamedIndividual ;
+    rdfs:label "Robotics Research Centre" ;
+    mowl:h_centreAbbreviation "RRC" ;
+    mowl:h_centreName "Robotics Research Centre" ;
+    mowl:h_centreURL "https://robotics.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_researchFocus "Robotics, Autonomous Navigation, Mobile Robots" .
+
+iiith:Centre_SCRC a mowl:h_ResearchCentre,
+        owl:NamedIndividual ;
+    rdfs:label "Smart City Research Centre" ;
+    mowl:h_centreAbbreviation "SCRC" ;
+    mowl:h_centreName "Smart City Research Centre" ;
+    mowl:h_centreURL "https://www.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_researchFocus "Smart Cities, IoT, Urban Computing" .
+
+iiith:Centre_SERC a mowl:h_ResearchCentre,
+        owl:NamedIndividual ;
+    rdfs:label "Software Engineering Research Centre" ;
+    mowl:h_centreAbbreviation "SERC" ;
+    mowl:h_centreName "Software Engineering Research Centre" ;
+    mowl:h_centreURL "https://serc.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_researchFocus "Software Engineering, Testing, Maintenance" .
+
+iiith:Centre_SPCRC a mowl:h_ResearchCentre,
+        owl:NamedIndividual ;
+    rdfs:label "Signal Processing and Communications Research Centre" ;
+    mowl:h_centreAbbreviation "SPCRC" ;
+    mowl:h_centreName "Signal Processing and Communications Research Centre" ;
+    mowl:h_centreURL "https://www.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_researchFocus "Signal Processing, Communications, 5G Networks" .
+
+iiith:Course_CG1_101_Introduction_to_Cognitive_Science a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CG1.101 - Introduction to Cognitive Science" ;
+    mowl:h_courseCode "CG1.101" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Introduction to Cognitive Science" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Cognitive_Science .
+
+iiith:Course_CG2_201_Computational_Neuroscience a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CG2.201 - Computational Neuroscience" ;
+    mowl:h_courseCode "CG2.201" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Computational Neuroscience" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Cognitive_Science .
+
+iiith:Course_CS0_101_Computer_Programming a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS0.101 - Computer Programming" ;
+    mowl:h_courseCode "CS0.101" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Computer Programming" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS1_101_Computational_Thinking a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS1.101 - Computational Thinking" ;
+    mowl:h_courseCode "CS1.101" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Computational Thinking" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS1_301_Data_Structures a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS1.301 - Data Structures" ;
+    mowl:h_courseCode "CS1.301" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Data Structures" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS2_101_Discrete_Mathematics a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS2.101 - Discrete Mathematics" ;
+    mowl:h_courseCode "CS2.101" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Discrete Mathematics" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS2_201_Design_and_Analysis_of_Algorithms a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS2.201 - Design and Analysis of Algorithms" ;
+    mowl:h_courseCode "CS2.201" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Design and Analysis of Algorithms" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS3_301_Operating_Systems a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS3.301 - Operating Systems" ;
+    mowl:h_courseCode "CS3.301" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Operating Systems" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS3_401_Computer_Networks a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS3.401 - Computer Networks" ;
+    mowl:h_courseCode "CS3.401" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Computer Networks" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS3_501_Compiler_Design a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS3.501 - Compiler Design" ;
+    mowl:h_courseCode "CS3.501" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Compiler Design" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS5_501_Computer_Architecture a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS5.501 - Computer Architecture" ;
+    mowl:h_courseCode "CS5.501" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Computer Architecture" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS6_301_Database_Systems a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS6.301 - Database Systems" ;
+    mowl:h_courseCode "CS6.301" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Database Systems" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS6_401_Software_Engineering a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS6.401 - Software Engineering" ;
+    mowl:h_courseCode "CS6.401" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Software Engineering" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS7_301_Machine_Learning a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS7.301 - Machine Learning" ;
+    mowl:h_courseCode "CS7.301" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Machine Learning" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS7_401_Theory_of_Computation a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS7.401 - Theory of Computation" ;
+    mowl:h_courseCode "CS7.401" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Theory of Computation" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS7_501_Deep_Learning a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS7.501 - Deep Learning" ;
+    mowl:h_courseCode "CS7.501" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Deep Learning" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS8_401_Information_Retrieval_and_Extraction a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS8.401 - Information Retrieval and Extraction" ;
+    mowl:h_courseCode "CS8.401" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Information Retrieval and Extraction" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS8_501_Natural_Language_Processing a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS8.501 - Natural Language Processing" ;
+    mowl:h_courseCode "CS8.501" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Natural Language Processing" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS8_601_Computer_Vision a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS8.601 - Computer Vision" ;
+    mowl:h_courseCode "CS8.601" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Computer Vision" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS8_701_Distributed_Systems a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS8.701 - Distributed Systems" ;
+    mowl:h_courseCode "CS8.701" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Distributed Systems" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS8_801_Cloud_Computing a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS8.801 - Cloud Computing" ;
+    mowl:h_courseCode "CS8.801" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Cloud Computing" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS9_101_Artificial_Intelligence a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS9.101 - Artificial Intelligence" ;
+    mowl:h_courseCode "CS9.101" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Artificial Intelligence" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS9_201_Reinforcement_Learning a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS9.201 - Reinforcement Learning" ;
+    mowl:h_courseCode "CS9.201" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Reinforcement Learning" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS9_301_Data_Mining a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS9.301 - Data Mining" ;
+    mowl:h_courseCode "CS9.301" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Data Mining" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS9_401_Computer_Graphics a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS9.401 - Computer Graphics" ;
+    mowl:h_courseCode "CS9.401" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Computer Graphics" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS9_501_Cryptography a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS9.501 - Cryptography" ;
+    mowl:h_courseCode "CS9.501" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Cryptography" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS9_601_Blockchain_Technologies a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS9.601 - Blockchain Technologies" ;
+    mowl:h_courseCode "CS9.601" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Blockchain Technologies" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS9_701_Statistical_Methods_in_AI a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS9.701 - Statistical Methods in AI" ;
+    mowl:h_courseCode "CS9.701" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Statistical Methods in AI" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS9_801_Robotics a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS9.801 - Robotics" ;
+    mowl:h_courseCode "CS9.801" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Robotics" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_CS9_901_Bioinformatics a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "CS9.901 - Bioinformatics" ;
+    mowl:h_courseCode "CS9.901" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Bioinformatics" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Computer_Science_and_Engineering .
+
+iiith:Course_EC1_101_Basic_Electronics a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "EC1.101 - Basic Electronics" ;
+    mowl:h_courseCode "EC1.101" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Basic Electronics" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Electronics_and_Communication_Engineering .
+
+iiith:Course_EC2_201_Analog_Circuits a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "EC2.201 - Analog Circuits" ;
+    mowl:h_courseCode "EC2.201" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Analog Circuits" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Electronics_and_Communication_Engineering .
+
+iiith:Course_EC3_301_Digital_Signal_Processing a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "EC3.301 - Digital Signal Processing" ;
+    mowl:h_courseCode "EC3.301" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Digital Signal Processing" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Electronics_and_Communication_Engineering .
+
+iiith:Course_EC3_401_Communication_Systems a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "EC3.401 - Communication Systems" ;
+    mowl:h_courseCode "EC3.401" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Communication Systems" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Electronics_and_Communication_Engineering .
+
+iiith:Course_EC4_401_VLSI_Design a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "EC4.401 - VLSI Design" ;
+    mowl:h_courseCode "EC4.401" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "VLSI Design" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Electronics_and_Communication_Engineering .
+
+iiith:Course_EC5_501_Embedded_Systems a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "EC5.501 - Embedded Systems" ;
+    mowl:h_courseCode "EC5.501" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Embedded Systems" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Electronics_and_Communication_Engineering .
+
+iiith:Course_EC6_101_Electromagnetic_Theory a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "EC6.101 - Electromagnetic Theory" ;
+    mowl:h_courseCode "EC6.101" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Electromagnetic Theory" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Electronics_and_Communication_Engineering .
+
+iiith:Course_EC6_201_Control_Systems a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "EC6.201 - Control Systems" ;
+    mowl:h_courseCode "EC6.201" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Control Systems" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Electronics_and_Communication_Engineering .
+
+iiith:Course_EC7_301_Wireless_Communications a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "EC7.301 - Wireless Communications" ;
+    mowl:h_courseCode "EC7.301" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "Wireless Communications" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Electronics_and_Communication_Engineering .
+
+iiith:Course_EC7_401_IoT_Systems_Design a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "EC7.401 - IoT Systems Design" ;
+    mowl:h_courseCode "EC7.401" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "IoT Systems Design" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Electronics_and_Communication_Engineering .
+
+iiith:Course_EC7_501_5G_and_Beyond a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "EC7.501 - 5G and Beyond" ;
+    mowl:h_courseCode "EC7.501" ;
+    mowl:h_courseLevel "Postgraduate" ;
+    mowl:h_courseName "5G and Beyond" ;
+    mowl:h_courseType "Elective" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Electronics_and_Communication_Engineering .
+
+iiith:Course_HS1_101_Introduction_to_Humanities a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "HS1.101 - Introduction to Humanities" ;
+    mowl:h_courseCode "HS1.101" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Introduction to Humanities" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 2 ;
+    mowl:h_taughtInDepartment iiith:Dept_Exact_Humanities .
+
+iiith:Course_MA1_101_Linear_Algebra a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "MA1.101 - Linear Algebra" ;
+    mowl:h_courseCode "MA1.101" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Linear Algebra" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Mathematics .
+
+iiith:Course_MA2_101_Probability_and_Statistics a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "MA2.101 - Probability and Statistics" ;
+    mowl:h_courseCode "MA2.101" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Probability and Statistics" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Mathematics .
+
+iiith:Course_MA3_101_Optimization_Methods a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "MA3.101 - Optimization Methods" ;
+    mowl:h_courseCode "MA3.101" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Optimization Methods" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Mathematics .
+
+iiith:Course_MA4_101_Numerical_Methods a mowl:h_Course,
+        owl:NamedIndividual ;
+    rdfs:label "MA4.101 - Numerical Methods" ;
+    mowl:h_courseCode "MA4.101" ;
+    mowl:h_courseLevel "Undergraduate" ;
+    mowl:h_courseName "Numerical Methods" ;
+    mowl:h_courseType "Core" ;
+    mowl:h_credits 4 ;
+    mowl:h_taughtInDepartment iiith:Dept_Mathematics .
+
+iiith:Dept_Center_for_VLSI_and_Embedded_Systems_Technology a mowl:h_Department,
+        owl:NamedIndividual ;
+    rdfs:label "Center for VLSI and Embedded Systems Technology" ;
+    mowl:h_departmentAbbreviation "CVEST" ;
+    mowl:h_departmentDescription "Focuses on VLSI design, testing, and embedded systems." ;
+    mowl:h_departmentName "Center for VLSI and Embedded Systems Technology" ;
+    mowl:h_departmentURL "https://www.iiit.ac.in/"^^xsd:anyURI .
+
+iiith:Event_E_Summit a mowl:h_Event,
+        owl:NamedIndividual ;
+    rdfs:label "E-Summit" ;
+    mowl:h_description "Annual entrepreneurship summit fostering startup culture" ;
+    mowl:h_eventName "E-Summit" ;
+    mowl:h_eventType "Entrepreneurship Summit" ;
+    mowl:h_frequency "Annual" .
+
+iiith:Event_Felicity a mowl:h_Event,
+        owl:NamedIndividual ;
+    rdfs:label "Felicity" ;
+    mowl:h_description "Annual inter-college cultural festival of IIIT Hyderabad" ;
+    mowl:h_eventName "Felicity" ;
+    mowl:h_eventType "Cultural Festival" ;
+    mowl:h_frequency "Annual" .
+
+iiith:Event_Freshman_Orientation a mowl:h_Event,
+        owl:NamedIndividual ;
+    rdfs:label "Freshman Orientation" ;
+    mowl:h_description "Orientation program for incoming students" ;
+    mowl:h_eventName "Freshman Orientation" ;
+    mowl:h_eventType "Orientation" ;
+    mowl:h_frequency "Annual" .
+
+iiith:Event_Placement_Drive a mowl:h_Event,
+        owl:NamedIndividual ;
+    rdfs:label "Placement Drive" ;
+    mowl:h_description "Annual campus placement drive with top companies" ;
+    mowl:h_eventName "Placement Drive" ;
+    mowl:h_eventType "Placements" ;
+    mowl:h_frequency "Annual" .
+
+iiith:Event_R_D_Showcase a mowl:h_Event,
+        owl:NamedIndividual ;
+    rdfs:label "R&D Showcase" ;
+    mowl:h_description "Showcase of research projects and labs across IIIT-H" ;
+    mowl:h_eventName "R&D Showcase" ;
+    mowl:h_eventType "Research Exhibition" ;
+    mowl:h_frequency "Annual" .
+
+iiith:Event_Tech_Talks_Series a mowl:h_Event,
+        owl:NamedIndividual ;
+    rdfs:label "Tech Talks Series" ;
+    mowl:h_description "Regular invited talks by industry and academia experts" ;
+    mowl:h_eventName "Tech Talks Series" ;
+    mowl:h_eventType "Seminar Series" ;
+    mowl:h_frequency "Monthly" .
+
+iiith:Facility_CIE_Centre_for_Innovation_and_Entrepreneurship a mowl:h_Facility,
+        owl:NamedIndividual ;
+    rdfs:label "CIE - Centre for Innovation and Entrepreneurship" ;
+    mowl:h_description "IIITH incubation centre for startups" ;
+    mowl:h_eventName "CIE - Centre for Innovation and Entrepreneurship" ;
+    mowl:h_eventType "Incubator" .
+
+iiith:Facility_Central_Library a mowl:h_Facility,
+        owl:NamedIndividual ;
+    rdfs:label "Central Library" ;
+    mowl:h_description "Well-equipped library with digital and physical resources" ;
+    mowl:h_eventName "Central Library" ;
+    mowl:h_eventType "Library" .
+
+iiith:Facility_Health_Centre a mowl:h_Facility,
+        owl:NamedIndividual ;
+    rdfs:label "Health Centre" ;
+    mowl:h_description "On-campus health centre for students and staff" ;
+    mowl:h_eventName "Health Centre" ;
+    mowl:h_eventType "Health Facility" .
+
+iiith:Facility_Himalaya_Building a mowl:h_Facility,
+        owl:NamedIndividual ;
+    rdfs:label "Himalaya Building" ;
+    mowl:h_description "Research labs and faculty offices" ;
+    mowl:h_eventName "Himalaya Building" ;
+    mowl:h_eventType "Academic Building" .
+
+iiith:Facility_Sports_Complex a mowl:h_Facility,
+        owl:NamedIndividual ;
+    rdfs:label "Sports Complex" ;
+    mowl:h_description "Indoor and outdoor sports facilities for students" ;
+    mowl:h_eventName "Sports Complex" ;
+    mowl:h_eventType "Sports Facility" .
+
+iiith:Facility_T_Hub_nearby a mowl:h_Facility,
+        owl:NamedIndividual ;
+    rdfs:label "T-Hub (nearby)" ;
+    mowl:h_description "Largest incubator in India, IIITH is a partner institution" ;
+    mowl:h_eventName "T-Hub (nearby)" ;
+    mowl:h_eventType "Incubator Collaboration" .
+
+iiith:Facility_Vindhya_Building a mowl:h_Facility,
+        owl:NamedIndividual ;
+    rdfs:label "Vindhya Building" ;
+    mowl:h_description "Main academic block housing classrooms and labs" ;
+    mowl:h_eventName "Vindhya Building" ;
+    mowl:h_eventType "Academic Building" .
+
+iiith:Faculty_Abhijit_Sen a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Abhijit Sen" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor" ;
+    mowl:h_facultyName "Abhijit Sen" ;
+    mowl:h_researchAreas "Operating Systems" .
+
+iiith:Faculty_Aftab_M_Hussain a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Aftab M Hussain" ;
+    mowl:h_belongsToDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
+    mowl:h_designation "Assistant Professor" ;
+    mowl:h_email "aftab.hussain@iiit.ac.in" ;
+    mowl:h_facultyName "Aftab M Hussain" ;
+    mowl:h_researchAreas "Flexible Electronics, VLSI" .
+
+iiith:Faculty_Anoop_M_Namboodiri a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Anoop M Namboodiri" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "anoop@iiit.ac.in" ;
+    mowl:h_facultyName "Anoop M Namboodiri" ;
+    mowl:h_researchAreas "Computer Vision, Biometrics" .
+
+iiith:Faculty_Avinash_Sharma a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Avinash Sharma" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Associate Professor" ;
+    mowl:h_email "avinash.sharma@iiit.ac.in" ;
+    mowl:h_facultyName "Avinash Sharma" ;
+    mowl:h_researchAreas "3D Computer Vision, Graphics" .
+
+iiith:Faculty_Charu_Sharma a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Charu Sharma" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Assistant Professor" ;
+    mowl:h_facultyName "Charu Sharma" ;
+    mowl:h_researchAreas "Graph Neural Networks, NLP" .
+
+iiith:Faculty_Dinesh_Babu_Jayagopi a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Dinesh Babu Jayagopi" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Visiting Faculty" ;
+    mowl:h_facultyName "Dinesh Babu Jayagopi" ;
+    mowl:h_researchAreas "Social Signal Processing" .
+
+iiith:Faculty_Girish_Varma a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Girish Varma" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Assistant Professor" ;
+    mowl:h_email "girish.varma@iiit.ac.in" ;
+    mowl:h_facultyName "Girish Varma" ;
+    mowl:h_researchAreas "Theoretical Computer Science, Machine Learning" .
+
+iiith:Faculty_Indranil_Chakrabarty a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Indranil Chakrabarty" ;
+    mowl:h_belongsToDepartment iiith:Dept_Mathematics ;
+    mowl:h_designation "Associate Professor" ;
+    mowl:h_facultyName "Indranil Chakrabarty" ;
+    mowl:h_researchAreas "Quantum Information Theory" .
+
+iiith:Faculty_K_Sri_Rama_Murthy a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "K Sri Rama Murthy" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor" ;
+    mowl:h_facultyName "K Sri Rama Murthy" ;
+    mowl:h_researchAreas "Kernel Methods, Machine Learning" .
+
+iiith:Faculty_Kamal_Karlapalem a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Kamal Karlapalem" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "kamal@iiit.ac.in" ;
+    mowl:h_facultyName "Kamal Karlapalem" ;
+    mowl:h_researchAreas "Databases, Data Warehousing" .
+
+iiith:Faculty_Kamalakar_Karlapalem a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Kamalakar Karlapalem" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor" ;
+    mowl:h_facultyName "Kamalakar Karlapalem" ;
+    mowl:h_researchAreas "Data Engineering" .
+
+iiith:Faculty_Kavita_Vemuri a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Kavita Vemuri" ;
+    mowl:h_belongsToDepartment iiith:Dept_Cognitive_Science ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "kavita@iiit.ac.in" ;
+    mowl:h_facultyName "Kavita Vemuri" ;
+    mowl:h_researchAreas "Cognitive Neuroscience" .
+
+iiith:Faculty_Kiran_Kumar_Kuchi a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Kiran Kumar Kuchi" ;
+    mowl:h_belongsToDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "kkuchi@iiit.ac.in" ;
+    mowl:h_facultyName "Kiran Kumar Kuchi" ;
+    mowl:h_researchAreas "Wireless Communications, 5G" .
+
+iiith:Faculty_Linga_Reddy_Cenkeramaddi a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Linga Reddy Cenkeramaddi" ;
+    mowl:h_belongsToDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
+    mowl:h_designation "Visiting Faculty" ;
+    mowl:h_facultyName "Linga Reddy Cenkeramaddi" ;
+    mowl:h_researchAreas "Embedded Systems, IoT" .
+
+iiith:Faculty_Makarand_Tapaswi a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Makarand Tapaswi" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Assistant Professor" ;
+    mowl:h_email "makarand.tapaswi@iiit.ac.in" ;
+    mowl:h_facultyName "Makarand Tapaswi" ;
+    mowl:h_researchAreas "Vision and Language, Video Understanding" .
+
+iiith:Faculty_Manish_Shrivastava a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Manish Shrivastava" ;
+    mowl:h_belongsToDepartment iiith:Dept_Language_Technologies_Research_Centre ;
+    mowl:h_designation "Associate Professor" ;
+    mowl:h_email "m.shrivastava@iiit.ac.in" ;
+    mowl:h_facultyName "Manish Shrivastava" ;
+    mowl:h_researchAreas "NLP, Machine Translation" .
+
+iiith:Faculty_Manohar_Kaul a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Manohar Kaul" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Associate Professor" ;
+    mowl:h_email "manohar.kaul@iiit.ac.in" ;
+    mowl:h_facultyName "Manohar Kaul" ;
+    mowl:h_researchAreas "Machine Learning, Computational Topology" .
+
+iiith:Faculty_Mohammed_Abdul_Qadeer a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Mohammed Abdul Qadeer" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Associate Professor" ;
+    mowl:h_facultyName "Mohammed Abdul Qadeer" ;
+    mowl:h_researchAreas "Networks, IoT" .
+
+iiith:Faculty_Pavan_Kumar_Anasosalu a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Pavan Kumar Anasosalu" ;
+    mowl:h_belongsToDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
+    mowl:h_designation "Assistant Professor" ;
+    mowl:h_facultyName "Pavan Kumar Anasosalu" ;
+    mowl:h_researchAreas "Signal Processing, Communications" .
+
+iiith:Faculty_Praveen_Paruchuri a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Praveen Paruchuri" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Associate Professor" ;
+    mowl:h_email "praveen.p@iiit.ac.in" ;
+    mowl:h_facultyName "Praveen Paruchuri" ;
+    mowl:h_researchAreas "Multi-agent Systems, Game Theory" .
+
+iiith:Faculty_Radhika_Mamidi a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Radhika Mamidi" ;
+    mowl:h_belongsToDepartment iiith:Dept_Language_Technologies_Research_Centre ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "radhika.mamidi@iiit.ac.in" ;
+    mowl:h_facultyName "Radhika Mamidi" ;
+    mowl:h_researchAreas "Computational Linguistics, NLP" .
+
+iiith:Faculty_Raj_Reddy a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Raj Reddy" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor Emeritus / Advisor" ;
+    mowl:h_facultyName "Raj Reddy" ;
+    mowl:h_researchAreas "AI, Robotics" .
+
+iiith:Faculty_Ramesh_Loganathan a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Ramesh Loganathan" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor of Practice" ;
+    mowl:h_email "ramesh.loganathan@iiit.ac.in" ;
+    mowl:h_facultyName "Ramesh Loganathan" ;
+    mowl:h_researchAreas "Software Engineering, Industry Collaboration" .
+
+iiith:Faculty_Renu_John a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Renu John" ;
+    mowl:h_belongsToDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "renu.john@iiit.ac.in" ;
+    mowl:h_facultyName "Renu John" ;
+    mowl:h_researchAreas "Photonics, Optical Engineering" .
+
+iiith:Faculty_Sachin_Lodha a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Sachin Lodha" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor of Practice" ;
+    mowl:h_facultyName "Sachin Lodha" ;
+    mowl:h_researchAreas "Applied Cryptography" .
+
+iiith:Faculty_Saikrishna_Rajagopal a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Saikrishna Rajagopal" ;
+    mowl:h_belongsToDepartment iiith:Dept_Mathematics ;
+    mowl:h_designation "Assistant Professor" ;
+    mowl:h_facultyName "Saikrishna Rajagopal" ;
+    mowl:h_researchAreas "Algebra, Number Theory" .
+
+iiith:Faculty_Santosh_Kumar_Vishvakarma a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Santosh Kumar Vishvakarma" ;
+    mowl:h_belongsToDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
+    mowl:h_designation "Associate Professor" ;
+    mowl:h_facultyName "Santosh Kumar Vishvakarma" ;
+    mowl:h_researchAreas "VLSI Design" .
+
+iiith:Faculty_Shourya_Roy a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Shourya Roy" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor of Practice" ;
+    mowl:h_facultyName "Shourya Roy" ;
+    mowl:h_researchAreas "NLP, AI for Enterprise" .
+
+iiith:Faculty_Shreyas_Sen a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Shreyas Sen" ;
+    mowl:h_belongsToDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
+    mowl:h_designation "Visiting Faculty" ;
+    mowl:h_facultyName "Shreyas Sen" ;
+    mowl:h_researchAreas "IoT, Circuits" .
+
+iiith:Faculty_Srijith_P_K a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Srijith P K" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Assistant Professor" ;
+    mowl:h_email "srijith.pk@iiit.ac.in" ;
+    mowl:h_facultyName "Srijith P K" ;
+    mowl:h_researchAreas "Machine Learning, Deep Learning" .
+
+iiith:Faculty_Suresh_Purini a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Suresh Purini" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Associate Professor" ;
+    mowl:h_email "suresh.purini@iiit.ac.in" ;
+    mowl:h_facultyName "Suresh Purini" ;
+    mowl:h_researchAreas "Compilers, Programming Languages" .
+
+iiith:Faculty_Syed_Iqbal a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Syed Iqbal" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Assistant Professor" ;
+    mowl:h_facultyName "Syed Iqbal" ;
+    mowl:h_researchAreas "Networks, Systems" .
+
+iiith:Faculty_Vasudeva_Varma a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Vasudeva Varma" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "vv@iiit.ac.in" ;
+    mowl:h_facultyName "Vasudeva Varma" ;
+    mowl:h_researchAreas "Information Retrieval, NLP" .
+
+iiith:Faculty_Venkatesh_Choppella a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Venkatesh Choppella" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Associate Professor" ;
+    mowl:h_email "venkatesh.choppella@iiit.ac.in" ;
+    mowl:h_facultyName "Venkatesh Choppella" ;
+    mowl:h_researchAreas "Programming Languages, Formal Methods" .
+
+iiith:Faculty_Vineet_Gandhi a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Vineet Gandhi" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Associate Professor" ;
+    mowl:h_email "vineet.gandhi@iiit.ac.in" ;
+    mowl:h_facultyName "Vineet Gandhi" ;
+    mowl:h_researchAreas "Computer Vision, Multi-modal Learning" .
+
+iiith:Faculty_Vishal_Patel a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Vishal Patel" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Adjunct Faculty" ;
+    mowl:h_facultyName "Vishal Patel" ;
+    mowl:h_researchAreas "Computer Vision, Deep Learning" .
+
+iiith:Faculty_Viswanath_Gunturi a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Viswanath Gunturi" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Assistant Professor" ;
+    mowl:h_facultyName "Viswanath Gunturi" ;
+    mowl:h_researchAreas "Spatial Databases, Graph Algorithms" .
+
+iiith:Program_B_Tech_Hons_in_CSE a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "B.Tech (Hons) in CSE" ;
+    mowl:h_offeredByDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_programDuration "4 years" ;
+    mowl:h_programLevel "Undergraduate" ;
+    mowl:h_programName "B.Tech (Hons) in CSE" ;
+    mowl:h_programType "B.Tech (Hons)" .
+
+iiith:Program_B_Tech_Hons_in_ECE a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "B.Tech (Hons) in ECE" ;
+    mowl:h_offeredByDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
+    mowl:h_programDuration "4 years" ;
+    mowl:h_programLevel "Undergraduate" ;
+    mowl:h_programName "B.Tech (Hons) in ECE" ;
+    mowl:h_programType "B.Tech (Hons)" .
+
+iiith:Program_B_Tech_MS_Dual_Degree_in_CSE a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "B.Tech + MS (Dual Degree) in CSE" ;
+    mowl:h_offeredByDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_programDuration "5 years" ;
+    mowl:h_programLevel "Undergraduate + Postgraduate" ;
+    mowl:h_programName "B.Tech + MS (Dual Degree) in CSE" ;
+    mowl:h_programType "Dual Degree" .
+
+iiith:Program_B_Tech_MS_Dual_Degree_in_ECE a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "B.Tech + MS (Dual Degree) in ECE" ;
+    mowl:h_offeredByDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
+    mowl:h_programDuration "5 years" ;
+    mowl:h_programLevel "Undergraduate + Postgraduate" ;
+    mowl:h_programName "B.Tech + MS (Dual Degree) in ECE" ;
+    mowl:h_programType "Dual Degree" .
+
+iiith:Program_B_Tech_in_Computer_Science_and_Engineering a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "B.Tech in Computer Science and Engineering" ;
+    mowl:h_offeredByDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_programDuration "4 years" ;
+    mowl:h_programLevel "Undergraduate" ;
+    mowl:h_programName "B.Tech in Computer Science and Engineering" ;
+    mowl:h_programType "B.Tech" .
+
+iiith:Program_B_Tech_in_Electronics_and_Communication_Engineering a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "B.Tech in Electronics and Communication Engineering" ;
+    mowl:h_offeredByDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
+    mowl:h_programDuration "4 years" ;
+    mowl:h_programLevel "Undergraduate" ;
+    mowl:h_programName "B.Tech in Electronics and Communication Engineering" ;
+    mowl:h_programType "B.Tech" .
+
+iiith:Program_MS_by_Research_in_Cognitive_Science a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "MS by Research in Cognitive Science" ;
+    mowl:h_offeredByDepartment iiith:Dept_Cognitive_Science ;
+    mowl:h_programDuration "2-3 years" ;
+    mowl:h_programLevel "Postgraduate" ;
+    mowl:h_programName "MS by Research in Cognitive Science" ;
+    mowl:h_programType "MS by Research" .
+
+iiith:Program_MS_by_Research_in_Computational_Linguistics a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "MS by Research in Computational Linguistics" ;
+    mowl:h_offeredByDepartment iiith:Dept_Language_Technologies_Research_Centre ;
+    mowl:h_programDuration "2-3 years" ;
+    mowl:h_programLevel "Postgraduate" ;
+    mowl:h_programName "MS by Research in Computational Linguistics" ;
+    mowl:h_programType "MS by Research" .
+
+iiith:Program_MS_by_Research_in_Computer_Science a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "MS by Research in Computer Science" ;
+    mowl:h_offeredByDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_programDuration "2-3 years" ;
+    mowl:h_programLevel "Postgraduate" ;
+    mowl:h_programName "MS by Research in Computer Science" ;
+    mowl:h_programType "MS by Research" .
+
+iiith:Program_MS_by_Research_in_Electronics_and_Communication a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "MS by Research in Electronics and Communication" ;
+    mowl:h_offeredByDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
+    mowl:h_programDuration "2-3 years" ;
+    mowl:h_programLevel "Postgraduate" ;
+    mowl:h_programName "MS by Research in Electronics and Communication" ;
+    mowl:h_programType "MS by Research" .
+
+iiith:Program_MS_by_Research_in_Exact_Humanities a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "MS by Research in Exact Humanities" ;
+    mowl:h_offeredByDepartment iiith:Dept_Exact_Humanities ;
+    mowl:h_programDuration "2-3 years" ;
+    mowl:h_programLevel "Postgraduate" ;
+    mowl:h_programName "MS by Research in Exact Humanities" ;
+    mowl:h_programType "MS by Research" .
+
+iiith:Program_M_Tech_in_Computer_Science_PGSSP_CEEP a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "M.Tech in Computer Science (PGSSP/CEEP)" ;
+    mowl:h_offeredByDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_programDuration "2 years" ;
+    mowl:h_programLevel "Postgraduate" ;
+    mowl:h_programName "M.Tech in Computer Science (PGSSP/CEEP)" ;
+    mowl:h_programType "M.Tech" .
+
+iiith:Program_M_Tech_in_Computer_Science_and_Engineering a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "M.Tech in Computer Science and Engineering" ;
+    mowl:h_offeredByDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_programDuration "2 years" ;
+    mowl:h_programLevel "Postgraduate" ;
+    mowl:h_programName "M.Tech in Computer Science and Engineering" ;
+    mowl:h_programType "M.Tech" .
+
+iiith:Program_M_Tech_in_Electronics_and_Communication_Engineering a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "M.Tech in Electronics and Communication Engineering" ;
+    mowl:h_offeredByDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
+    mowl:h_programDuration "2 years" ;
+    mowl:h_programLevel "Postgraduate" ;
+    mowl:h_programName "M.Tech in Electronics and Communication Engineering" ;
+    mowl:h_programType "M.Tech" .
+
+iiith:Program_PhD_in_Cognitive_Science a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "PhD in Cognitive Science" ;
+    mowl:h_offeredByDepartment iiith:Dept_Cognitive_Science ;
+    mowl:h_programDuration "4-6 years" ;
+    mowl:h_programLevel "Doctoral" ;
+    mowl:h_programName "PhD in Cognitive Science" ;
+    mowl:h_programType "PhD" .
+
+iiith:Program_PhD_in_Computational_Linguistics a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "PhD in Computational Linguistics" ;
+    mowl:h_offeredByDepartment iiith:Dept_Language_Technologies_Research_Centre ;
+    mowl:h_programDuration "4-6 years" ;
+    mowl:h_programLevel "Doctoral" ;
+    mowl:h_programName "PhD in Computational Linguistics" ;
+    mowl:h_programType "PhD" .
+
+iiith:Program_PhD_in_Computer_Science_and_Engineering a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "PhD in Computer Science and Engineering" ;
+    mowl:h_offeredByDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_programDuration "4-6 years" ;
+    mowl:h_programLevel "Doctoral" ;
+    mowl:h_programName "PhD in Computer Science and Engineering" ;
+    mowl:h_programType "PhD" .
+
+iiith:Program_PhD_in_Electronics_and_Communication_Engineering a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "PhD in Electronics and Communication Engineering" ;
+    mowl:h_offeredByDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
+    mowl:h_programDuration "4-6 years" ;
+    mowl:h_programLevel "Doctoral" ;
+    mowl:h_programName "PhD in Electronics and Communication Engineering" ;
+    mowl:h_programType "PhD" .
+
+iiith:Program_PhD_in_Exact_Humanities a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "PhD in Exact Humanities" ;
+    mowl:h_offeredByDepartment iiith:Dept_Exact_Humanities ;
+    mowl:h_programDuration "4-6 years" ;
+    mowl:h_programLevel "Doctoral" ;
+    mowl:h_programName "PhD in Exact Humanities" ;
+    mowl:h_programType "PhD" .
+
+iiith:Program_PhD_in_Mathematics a mowl:h_Program,
+        owl:NamedIndividual ;
+    rdfs:label "PhD in Mathematics" ;
+    mowl:h_offeredByDepartment iiith:Dept_Mathematics ;
+    mowl:h_programDuration "4-6 years" ;
+    mowl:h_programLevel "Doctoral" ;
+    mowl:h_programName "PhD in Mathematics" ;
+    mowl:h_programType "PhD" .
+
+iiith:Faculty_Bapi_Raju_Surampudi a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Bapi Raju Surampudi" ;
+    mowl:h_belongsToDepartment iiith:Dept_Cognitive_Science ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "raju.bapi@iiit.ac.in" ;
+    mowl:h_facultyName "Bapi Raju Surampudi" ;
+    mowl:h_researchAreas "Computational Neuroscience, Machine Learning" .
+
+iiith:Faculty_C_V_Jawahar a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "C V Jawahar" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor, Dean R&D" ;
+    mowl:h_email "jawahar@iiit.ac.in" ;
+    mowl:h_facultyName "C V Jawahar" ;
+    mowl:h_researchAreas "Computer Vision, Document Image Analysis" .
+
+iiith:Faculty_Nita_Parekh a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Nita Parekh" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "nita@iiit.ac.in" ;
+    mowl:h_facultyName "Nita Parekh" ;
+    mowl:h_researchAreas "Bioinformatics, Computational Biology" .
+
+iiith:Faculty_Ponnurangam_Kumaraguru a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Ponnurangam Kumaraguru" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "pk.guru@iiit.ac.in" ;
+    mowl:h_facultyName "Ponnurangam Kumaraguru" ;
+    mowl:h_researchAreas "Privacy, Security, Social Computing" .
+
+iiith:Faculty_Sachin_Chaudhari a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Sachin Chaudhari" ;
+    mowl:h_belongsToDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
+    mowl:h_designation "Associate Professor" ;
+    mowl:h_email "sachin.chaudhari@iiit.ac.in" ;
+    mowl:h_facultyName "Sachin Chaudhari" ;
+    mowl:h_researchAreas "Wireless Communications, Signal Processing" .
+
+iiith:Faculty_Vikram_Pudi a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Vikram Pudi" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "vikram@iiit.ac.in" ;
+    mowl:h_facultyName "Vikram Pudi" ;
+    mowl:h_researchAreas "Data Mining, Databases" .
+
+iiith:Faculty_Dipti_Misra_Sharma a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Dipti Misra Sharma" ;
+    mowl:h_belongsToDepartment iiith:Dept_Language_Technologies_Research_Centre ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "dipti@iiit.ac.in" ;
+    mowl:h_facultyName "Dipti Misra Sharma" ;
+    mowl:h_researchAreas "NLP, Computational Linguistics" .
+
+iiith:Faculty_Kannan_Srinathan a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Kannan Srinathan" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "srinathan@iiit.ac.in" ;
+    mowl:h_facultyName "Kannan Srinathan" ;
+    mowl:h_researchAreas "Cryptography, Distributed Computing" .
+
+iiith:Faculty_P_J_Narayanan a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "P J Narayanan" ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor & Director" ;
+    mowl:h_email "pjn@iiit.ac.in" ;
+    mowl:h_facultyName "P J Narayanan" ;
+    mowl:h_researchAreas "Computer Vision, GPU Computing" .
+
+iiith:Dept_Exact_Humanities a mowl:h_Department,
+        owl:NamedIndividual ;
+    rdfs:label "Exact Humanities" ;
+    mowl:h_departmentAbbreviation "EH" ;
+    mowl:h_departmentDescription "A unique department taking a computational approach to humanities and social sciences." ;
+    mowl:h_departmentName "Exact Humanities" ;
+    mowl:h_departmentURL "https://www.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_hasCourse iiith:Course_HS1_101_Introduction_to_Humanities .
+
+iiith:Dept_Language_Technologies_Research_Centre a mowl:h_Department,
+        owl:NamedIndividual ;
+    rdfs:label "Language Technologies Research Centre" ;
+    mowl:h_departmentAbbreviation "LTRC" ;
+    mowl:h_departmentDescription "LTRC focuses on natural language processing, computational linguistics and language technologies." ;
+    mowl:h_departmentName "Language Technologies Research Centre" ;
+    mowl:h_departmentURL "https://ltrc.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_headedBy iiith:Faculty_Dipti_Misra_Sharma .
+
+iiith:Dept_Cognitive_Science a mowl:h_Department,
+        owl:NamedIndividual ;
+    rdfs:label "Cognitive Science" ;
+    mowl:h_departmentAbbreviation "CogSci" ;
+    mowl:h_departmentDescription "The Cognitive Science department studies the mind and intelligence using computational approaches." ;
+    mowl:h_departmentName "Cognitive Science" ;
+    mowl:h_departmentURL "https://cogsci.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_hasCourse iiith:Course_CG1_101_Introduction_to_Cognitive_Science,
+        iiith:Course_CG2_201_Computational_Neuroscience ;
+    mowl:h_headedBy iiith:Faculty_Bapi_Raju_Surampudi .
+
+mowl:h_Event a owl:Class ;
+    rdfs:label "h_Event" ;
+    rdfs:comment "An event or activity organized by the institution" .
+
+iiith:Dept_Mathematics a mowl:h_Department,
+        owl:NamedIndividual ;
+    rdfs:label "Mathematics" ;
+    mowl:h_departmentAbbreviation "Maths" ;
+    mowl:h_departmentDescription "The Mathematics group at IIITH covers pure and applied mathematics." ;
+    mowl:h_departmentName "Mathematics" ;
+    mowl:h_departmentURL "https://www.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_hasCourse iiith:Course_MA1_101_Linear_Algebra,
+        iiith:Course_MA2_101_Probability_and_Statistics,
+        iiith:Course_MA3_101_Optimization_Methods,
+        iiith:Course_MA4_101_Numerical_Methods .
+
+mowl:h_Facility a owl:Class ;
+    rdfs:label "h_Facility" ;
+    rdfs:comment "A facility / infrastructure available at the institution" .
+
+mowl:h_Institution a owl:Class ;
+    rdfs:label "h_Institution" ;
+    rdfs:comment "An educational institution" .
+
+mowl:h_Department a owl:Class ;
+    rdfs:label "h_Department" ;
+    rdfs:comment "An academic department within an institution" .
+
+mowl:h_ResearchCentre a owl:Class ;
+    rdfs:label "h_ResearchCentre" ;
+    rdfs:comment "A research centre or lab within the institution" .
+
+mowl:h_Program a owl:Class ;
+    rdfs:label "h_Program" ;
+    rdfs:comment "An academic degree program offered by an institution" .
+
+iiith:Dept_Electronics_and_Communication_Engineering a mowl:h_Department,
+        owl:NamedIndividual ;
+    rdfs:label "Electronics and Communication Engineering" ;
+    mowl:h_departmentAbbreviation "ECE" ;
+    mowl:h_departmentDescription "ECE department focuses on communications, VLSI, signal processing and embedded systems." ;
+    mowl:h_departmentName "Electronics and Communication Engineering" ;
+    mowl:h_departmentURL "https://ece.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_hasCourse iiith:Course_EC1_101_Basic_Electronics,
+        iiith:Course_EC2_201_Analog_Circuits,
+        iiith:Course_EC3_301_Digital_Signal_Processing,
+        iiith:Course_EC3_401_Communication_Systems,
+        iiith:Course_EC4_401_VLSI_Design,
+        iiith:Course_EC5_501_Embedded_Systems,
+        iiith:Course_EC6_101_Electromagnetic_Theory,
+        iiith:Course_EC6_201_Control_Systems,
+        iiith:Course_EC7_301_Wireless_Communications,
+        iiith:Course_EC7_401_IoT_Systems_Design,
+        iiith:Course_EC7_501_5G_and_Beyond ;
+    mowl:h_headedBy iiith:Faculty_Sachin_Chaudhari .
+
+mowl:h_Course a owl:Class ;
+    rdfs:label "h_Course" ;
+    rdfs:comment "A course offered as part of academic curriculum" .
+
+mowl:h_Faculty a owl:Class ;
+    rdfs:label "h_Faculty" ;
+    rdfs:comment "A faculty member / professor at the institution" .
+
+iiith:Dept_Computer_Science_and_Engineering a mowl:h_Department,
+        owl:NamedIndividual ;
+    rdfs:label "Computer Science and Engineering" ;
+    mowl:h_departmentAbbreviation "CSE" ;
+    mowl:h_departmentDescription "The CSE department at IIIT Hyderabad focuses on cutting-edge research and education in computer science." ;
+    mowl:h_departmentName "Computer Science and Engineering" ;
+    mowl:h_departmentURL "https://cse.iiit.ac.in/"^^xsd:anyURI ;
+    mowl:h_hasCourse iiith:Course_CS0_101_Computer_Programming,
+        iiith:Course_CS1_101_Computational_Thinking,
+        iiith:Course_CS1_301_Data_Structures,
+        iiith:Course_CS2_101_Discrete_Mathematics,
+        iiith:Course_CS2_201_Design_and_Analysis_of_Algorithms,
+        iiith:Course_CS3_301_Operating_Systems,
+        iiith:Course_CS3_401_Computer_Networks,
+        iiith:Course_CS3_501_Compiler_Design,
+        iiith:Course_CS5_501_Computer_Architecture,
+        iiith:Course_CS6_301_Database_Systems,
+        iiith:Course_CS6_401_Software_Engineering,
+        iiith:Course_CS7_301_Machine_Learning,
+        iiith:Course_CS7_401_Theory_of_Computation,
+        iiith:Course_CS7_501_Deep_Learning,
+        iiith:Course_CS8_401_Information_Retrieval_and_Extraction,
+        iiith:Course_CS8_501_Natural_Language_Processing,
+        iiith:Course_CS8_601_Computer_Vision,
+        iiith:Course_CS8_701_Distributed_Systems,
+        iiith:Course_CS8_801_Cloud_Computing,
+        iiith:Course_CS9_101_Artificial_Intelligence,
+        iiith:Course_CS9_201_Reinforcement_Learning,
+        iiith:Course_CS9_301_Data_Mining,
+        iiith:Course_CS9_401_Computer_Graphics,
+        iiith:Course_CS9_501_Cryptography,
+        iiith:Course_CS9_601_Blockchain_Technologies,
+        iiith:Course_CS9_701_Statistical_Methods_in_AI,
+        iiith:Course_CS9_801_Robotics,
+        iiith:Course_CS9_901_Bioinformatics ;
+    mowl:h_headedBy iiith:Faculty_Kannan_Srinathan .
+
