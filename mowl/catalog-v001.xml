@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <uri id="Imports Wizard Entry" name="http://www.semanticweb.org/iiith" uri="file:/Users/prateek/Desktop/Extra/rough/leetcode_practice/dm/iiith.owl"/>
+    <uri id="Imports Wizard Entry" name="http://www.iiitb.ac.in/ontology/IIITB#" uri="iiitb_master.owl"/>
+    <group id="Folder Repository, directory=, recursive=true, Auto-Update=true, version=2" prefer="public" xml:base="">
+        <uri id="Automatically generated entry, Timestamp=1773075357391" name="http://www.iiitb.ac.in/ontology/IIITB#" uri="iiitb_master.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1773075357391" name="http://www.iiitd.ac.in/ontology/IIITD#" uri="iiitd_master%20(1).owl"/>
+        <uri id="Automatically generated entry, Timestamp=1773075357391" name="http://www.semanticweb.org/mowl" uri="MOWL_Schema_New.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1773075357391" name="http://www.semanticweb.org/mowl#" uri="MOWL_Schema.owl"/>
+        <uri id="Automatically generated entry, Timestamp=1773075357391" name="http://www.semanticweb.org/mowl/mapping" uri="MOWL_Mapping.owl"/>
+    </group>
+</catalog>

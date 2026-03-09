@@ -1,0 +1,1531 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:mowl="http://www.semanticweb.org/mowl#"
+         xml:base="http://www.semanticweb.org/mowl">
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       ONTOLOGY DECLARATION
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:Ontology rdf:about="http://www.semanticweb.org/mowl">
+    <rdfs:label xml:lang="en">Master OWL (MOWL) Schema for Academic Institutions</rdfs:label>
+    <rdfs:comment xml:lang="en">A comprehensive Master OWL schema designed to integrate and represent all aspects of an ideal academic institution. This schema unifies the ontologies of IIIT Hyderabad, IIIT Bangalore, and IIIT Delhi, covering institutional structure, academics, research, placements, facilities, accreditations, events, awards, student life, and industry partnerships.</rdfs:comment>
+    <owl:versionInfo>2.0</owl:versionInfo>
+  </owl:Ontology>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       CLASSES - Institutional Structure
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Institution">
+    <rdfs:label xml:lang="en">Institution</rdfs:label>
+    <rdfs:comment xml:lang="en">An educational institution (university, institute, college, etc.)</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Department">
+    <rdfs:label xml:lang="en">Department</rdfs:label>
+    <rdfs:comment xml:lang="en">An academic department within an institution</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#School">
+    <rdfs:label xml:lang="en">School</rdfs:label>
+    <rdfs:comment xml:lang="en">A school or college within a larger institution</rdfs:comment>
+  </owl:Class>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       CLASSES - People
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Person">
+    <rdfs:label xml:lang="en">Person</rdfs:label>
+    <rdfs:comment xml:lang="en">A person associated with the institution</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Faculty">
+    <rdfs:label xml:lang="en">Faculty</rdfs:label>
+    <rdfs:comment xml:lang="en">A faculty member or professor at the institution</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Person"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Student">
+    <rdfs:label xml:lang="en">Student</rdfs:label>
+    <rdfs:comment xml:lang="en">A student enrolled at the institution</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Person"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Staff">
+    <rdfs:label xml:lang="en">Staff</rdfs:label>
+    <rdfs:comment xml:lang="en">Administrative or technical staff at the institution</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Person"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Alumni">
+    <rdfs:label xml:lang="en">Alumni</rdfs:label>
+    <rdfs:comment xml:lang="en">A graduate or former student of the institution</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Person"/>
+  </owl:Class>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       CLASSES - Academic Programs
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Program">
+    <rdfs:label xml:lang="en">Program</rdfs:label>
+    <rdfs:comment xml:lang="en">An academic program (degree program) offered by the institution</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#UndergraduateProgram">
+    <rdfs:label xml:lang="en">UndergraduateProgram</rdfs:label>
+    <rdfs:comment xml:lang="en">An undergraduate degree program (B.Tech, B.Sc, B.E., etc.)</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Program"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#PostgraduateProgram">
+    <rdfs:label xml:lang="en">PostgraduateProgram</rdfs:label>
+    <rdfs:comment xml:lang="en">A postgraduate degree program (M.Tech, M.Sc, MBA, MS, etc.)</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Program"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#DoctoralProgram">
+    <rdfs:label xml:lang="en">DoctoralProgram</rdfs:label>
+    <rdfs:comment xml:lang="en">A doctoral program (PhD, MS by Research, etc.)</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Program"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#DiplomaProgram">
+    <rdfs:label xml:lang="en">DiplomaProgram</rdfs:label>
+    <rdfs:comment xml:lang="en">A diploma or certificate program</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Program"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Course">
+    <rdfs:label xml:lang="en">Course</rdfs:label>
+    <rdfs:comment xml:lang="en">A course offered as part of the academic curriculum</rdfs:comment>
+  </owl:Class>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       CLASSES - Research
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#ResearchLab">
+    <rdfs:label xml:lang="en">ResearchLab</rdfs:label>
+    <rdfs:comment xml:lang="en">A research laboratory within a department</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#ResearchCentre">
+    <rdfs:label xml:lang="en">ResearchCentre</rdfs:label>
+    <rdfs:comment xml:lang="en">A research centre or institute, often interdisciplinary</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#ResearchProject">
+    <rdfs:label xml:lang="en">ResearchProject</rdfs:label>
+    <rdfs:comment xml:lang="en">A funded or ongoing research project</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Publication">
+    <rdfs:label xml:lang="en">Publication</rdfs:label>
+    <rdfs:comment xml:lang="en">A research publication (journal article, conference paper, etc.)</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Patent">
+    <rdfs:label xml:lang="en">Patent</rdfs:label>
+    <rdfs:comment xml:lang="en">A patent filed or granted</rdfs:comment>
+  </owl:Class>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       CLASSES - Facilities and Infrastructure
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Facility">
+    <rdfs:label xml:lang="en">Facility</rdfs:label>
+    <rdfs:comment xml:lang="en">A facility or infrastructure available at the institution</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#AcademicFacility">
+    <rdfs:label xml:lang="en">AcademicFacility</rdfs:label>
+    <rdfs:comment xml:lang="en">Academic facilities like libraries, labs, classrooms</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Facility"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#ResidentialFacility">
+    <rdfs:label xml:lang="en">ResidentialFacility</rdfs:label>
+    <rdfs:comment xml:lang="en">Residential facilities like hostels and guest houses</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Facility"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#SportsFacility">
+    <rdfs:label xml:lang="en">SportsFacility</rdfs:label>
+    <rdfs:comment xml:lang="en">Sports and recreation facilities</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Facility"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#MedicalFacility">
+    <rdfs:label xml:lang="en">MedicalFacility</rdfs:label>
+    <rdfs:comment xml:lang="en">Medical and health facilities</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Facility"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#FoodFacility">
+    <rdfs:label xml:lang="en">FoodFacility</rdfs:label>
+    <rdfs:comment xml:lang="en">Food courts, cafeterias, mess facilities</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Facility"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#InnovationFacility">
+    <rdfs:label xml:lang="en">InnovationFacility</rdfs:label>
+    <rdfs:comment xml:lang="en">Innovation and incubation centres, maker spaces</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Facility"/>
+  </owl:Class>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       CLASSES - Placements, Recruitment and Industry
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Placement">
+    <rdfs:label xml:lang="en">Placement</rdfs:label>
+    <rdfs:comment xml:lang="en">Placement record for a particular year</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Recruiter">
+    <rdfs:label xml:lang="en">Recruiter</rdfs:label>
+    <rdfs:comment xml:lang="en">A company that recruits from the institution</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#IndustryPartner">
+    <rdfs:label xml:lang="en">IndustryPartner</rdfs:label>
+    <rdfs:comment xml:lang="en">An industry partner collaborating with the institution</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Internship">
+    <rdfs:label xml:lang="en">Internship</rdfs:label>
+    <rdfs:comment xml:lang="en">An internship opportunity or record</rdfs:comment>
+  </owl:Class>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       CLASSES - Accreditation, Rankings, Awards
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Accreditation">
+    <rdfs:label xml:lang="en">Accreditation</rdfs:label>
+    <rdfs:comment xml:lang="en">An accreditation granted by an accrediting body (NAAC, NBA, etc.)</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Ranking">
+    <rdfs:label xml:lang="en">Ranking</rdfs:label>
+    <rdfs:comment xml:lang="en">A ranking from a ranking body (NIRF, QS, THE, etc.)</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Award">
+    <rdfs:label xml:lang="en">Award</rdfs:label>
+    <rdfs:comment xml:lang="en">An award or recognition received</rdfs:comment>
+  </owl:Class>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       CLASSES - Events and Student Life
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Event">
+    <rdfs:label xml:lang="en">Event</rdfs:label>
+    <rdfs:comment xml:lang="en">An event organized by or at the institution</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Conference">
+    <rdfs:label xml:lang="en">Conference</rdfs:label>
+    <rdfs:comment xml:lang="en">An academic or professional conference</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Event"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Workshop">
+    <rdfs:label xml:lang="en">Workshop</rdfs:label>
+    <rdfs:comment xml:lang="en">A workshop or training event</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Event"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#Seminar">
+    <rdfs:label xml:lang="en">Seminar</rdfs:label>
+    <rdfs:comment xml:lang="en">A seminar or guest lecture event</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#Event"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#StudentClub">
+    <rdfs:label xml:lang="en">StudentClub</rdfs:label>
+    <rdfs:comment xml:lang="en">A student club or organization</rdfs:comment>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#TechnicalClub">
+    <rdfs:label xml:lang="en">TechnicalClub</rdfs:label>
+    <rdfs:comment xml:lang="en">A technical or programming club</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#StudentClub"/>
+  </owl:Class>
+
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#CulturalClub">
+    <rdfs:label xml:lang="en">CulturalClub</rdfs:label>
+    <rdfs:comment xml:lang="en">A cultural, arts, or music club</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/mowl#StudentClub"/>
+  </owl:Class>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       DATA PROPERTIES - Institution Properties
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#institutionName">
+    <rdfs:label xml:lang="en">institutionName</rdfs:label>
+    <rdfs:comment xml:lang="en">Full name of the institution</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Institution"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#abbreviation">
+    <rdfs:label xml:lang="en">abbreviation</rdfs:label>
+    <rdfs:comment xml:lang="en">Abbreviation or short name of the institution</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#establishedYear">
+    <rdfs:label xml:lang="en">establishedYear</rdfs:label>
+    <rdfs:comment xml:lang="en">Year the institution was established</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#institutionType">
+    <rdfs:label xml:lang="en">institutionType</rdfs:label>
+    <rdfs:comment xml:lang="en">Type of institution (Deemed University, Autonomous, State, Central, etc.)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#location">
+    <rdfs:label xml:lang="en">location</rdfs:label>
+    <rdfs:comment xml:lang="en">Location / address of the entity</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#city">
+    <rdfs:label xml:lang="en">city</rdfs:label>
+    <rdfs:comment xml:lang="en">City where the institution is located</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#state">
+    <rdfs:label xml:lang="en">state</rdfs:label>
+    <rdfs:comment xml:lang="en">State or province</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#country">
+    <rdfs:label xml:lang="en">country</rdfs:label>
+    <rdfs:comment xml:lang="en">Country</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#pincode">
+    <rdfs:label xml:lang="en">pincode</rdfs:label>
+    <rdfs:comment xml:lang="en">Postal/ZIP code</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#campusArea">
+    <rdfs:label xml:lang="en">campusArea</rdfs:label>
+    <rdfs:comment xml:lang="en">Campus area (e.g., in acres)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#website">
+    <rdfs:label xml:lang="en">website</rdfs:label>
+    <rdfs:comment xml:lang="en">Official website URL</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#email">
+    <rdfs:label xml:lang="en">email</rdfs:label>
+    <rdfs:comment xml:lang="en">Contact email address</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#phone">
+    <rdfs:label xml:lang="en">phone</rdfs:label>
+    <rdfs:comment xml:lang="en">Contact phone number</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#fax">
+    <rdfs:label xml:lang="en">fax</rdfs:label>
+    <rdfs:comment xml:lang="en">Fax number</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#motto">
+    <rdfs:label xml:lang="en">motto</rdfs:label>
+    <rdfs:comment xml:lang="en">Motto of the institution</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#vision">
+    <rdfs:label xml:lang="en">vision</rdfs:label>
+    <rdfs:comment xml:lang="en">Vision statement</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#mission">
+    <rdfs:label xml:lang="en">mission</rdfs:label>
+    <rdfs:comment xml:lang="en">Mission statement</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#affiliation">
+    <rdfs:label xml:lang="en">affiliation</rdfs:label>
+    <rdfs:comment xml:lang="en">Affiliation details (e.g., UGC, AICTE)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#ranking">
+    <rdfs:label xml:lang="en">ranking</rdfs:label>
+    <rdfs:comment xml:lang="en">General ranking information text</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#totalStudents">
+    <rdfs:label xml:lang="en">totalStudents</rdfs:label>
+    <rdfs:comment xml:lang="en">Total number of students</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#totalFaculty">
+    <rdfs:label xml:lang="en">totalFaculty</rdfs:label>
+    <rdfs:comment xml:lang="en">Total number of faculty members</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       DATA PROPERTIES - Department Properties
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#departmentName">
+    <rdfs:label xml:lang="en">departmentName</rdfs:label>
+    <rdfs:comment xml:lang="en">Full name of the department</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Department"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#departmentAbbreviation">
+    <rdfs:label xml:lang="en">departmentAbbreviation</rdfs:label>
+    <rdfs:comment xml:lang="en">Abbreviation of the department (e.g., CSE, ECE)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#departmentURL">
+    <rdfs:label xml:lang="en">departmentURL</rdfs:label>
+    <rdfs:comment xml:lang="en">Department website URL</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#departmentDescription">
+    <rdfs:label xml:lang="en">departmentDescription</rdfs:label>
+    <rdfs:comment xml:lang="en">Description of the department and its focus areas</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       DATA PROPERTIES - Person / Faculty Properties
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#personName">
+    <rdfs:label xml:lang="en">personName</rdfs:label>
+    <rdfs:comment xml:lang="en">Full name of the person</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Person"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#firstName">
+    <rdfs:label xml:lang="en">firstName</rdfs:label>
+    <rdfs:comment xml:lang="en">First name</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#lastName">
+    <rdfs:label xml:lang="en">lastName</rdfs:label>
+    <rdfs:comment xml:lang="en">Last name / surname</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#middleName">
+    <rdfs:label xml:lang="en">middleName</rdfs:label>
+    <rdfs:comment xml:lang="en">Middle name</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#designation">
+    <rdfs:label xml:lang="en">designation</rdfs:label>
+    <rdfs:comment xml:lang="en">Designation or title (Professor, Associate Professor, Assistant Professor, etc.)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#researchAreas">
+    <rdfs:label xml:lang="en">researchAreas</rdfs:label>
+    <rdfs:comment xml:lang="en">Research areas and interests</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#specialization">
+    <rdfs:label xml:lang="en">specialization</rdfs:label>
+    <rdfs:comment xml:lang="en">Area of specialization</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#qualification">
+    <rdfs:label xml:lang="en">qualification</rdfs:label>
+    <rdfs:comment xml:lang="en">Educational qualification</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#phdFrom">
+    <rdfs:label xml:lang="en">phdFrom</rdfs:label>
+    <rdfs:comment xml:lang="en">Institution from which PhD was obtained</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#experienceYears">
+    <rdfs:label xml:lang="en">experienceYears</rdfs:label>
+    <rdfs:comment xml:lang="en">Years of experience</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#joiningDate">
+    <rdfs:label xml:lang="en">joiningDate</rdfs:label>
+    <rdfs:comment xml:lang="en">Date of joining the institution</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#googleScholarID">
+    <rdfs:label xml:lang="en">googleScholarID</rdfs:label>
+    <rdfs:comment xml:lang="en">Google Scholar profile ID</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#orcidID">
+    <rdfs:label xml:lang="en">orcidID</rdfs:label>
+    <rdfs:comment xml:lang="en">ORCID identifier</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#researcherID">
+    <rdfs:label xml:lang="en">researcherID</rdfs:label>
+    <rdfs:comment xml:lang="en">Web of Science Researcher ID</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#scopusID">
+    <rdfs:label xml:lang="en">scopusID</rdfs:label>
+    <rdfs:comment xml:lang="en">Scopus Author ID</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#hIndex">
+    <rdfs:label xml:lang="en">hIndex</rdfs:label>
+    <rdfs:comment xml:lang="en">h-index of the researcher</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#citationCount">
+    <rdfs:label xml:lang="en">citationCount</rdfs:label>
+    <rdfs:comment xml:lang="en">Total citation count</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#biography">
+    <rdfs:label xml:lang="en">biography</rdfs:label>
+    <rdfs:comment xml:lang="en">Biographical information</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#officeRoom">
+    <rdfs:label xml:lang="en">officeRoom</rdfs:label>
+    <rdfs:comment xml:lang="en">Office room number or location</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#officeHours">
+    <rdfs:label xml:lang="en">officeHours</rdfs:label>
+    <rdfs:comment xml:lang="en">Office hours for students</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#profileURL">
+    <rdfs:label xml:lang="en">profileURL</rdfs:label>
+    <rdfs:comment xml:lang="en">URL to faculty or person profile page</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </owl:DatatypeProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       DATA PROPERTIES - Program Properties
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#programName">
+    <rdfs:label xml:lang="en">programName</rdfs:label>
+    <rdfs:comment xml:lang="en">Full name of the program</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Program"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#programCode">
+    <rdfs:label xml:lang="en">programCode</rdfs:label>
+    <rdfs:comment xml:lang="en">Program code identifier</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#programLevel">
+    <rdfs:label xml:lang="en">programLevel</rdfs:label>
+    <rdfs:comment xml:lang="en">Level of the program (UG, PG, PhD, Diploma, etc.)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#programType">
+    <rdfs:label xml:lang="en">programType</rdfs:label>
+    <rdfs:comment xml:lang="en">Type of the program (B.Tech, M.Tech, MBA, MS by Research, PhD, Dual Degree, etc.)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#duration">
+    <rdfs:label xml:lang="en">duration</rdfs:label>
+    <rdfs:comment xml:lang="en">Duration of the program (e.g., 4 years, 2 years)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#totalCredits">
+    <rdfs:label xml:lang="en">totalCredits</rdfs:label>
+    <rdfs:comment xml:lang="en">Total credits required for the program</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#totalSeats">
+    <rdfs:label xml:lang="en">totalSeats</rdfs:label>
+    <rdfs:comment xml:lang="en">Total number of seats available</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#admissionCriteria">
+    <rdfs:label xml:lang="en">admissionCriteria</rdfs:label>
+    <rdfs:comment xml:lang="en">Admission criteria description</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#jeeCutoff">
+    <rdfs:label xml:lang="en">jeeCutoff</rdfs:label>
+    <rdfs:comment xml:lang="en">JEE cutoff rank for admission</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#gateCutoff">
+    <rdfs:label xml:lang="en">gateCutoff</rdfs:label>
+    <rdfs:comment xml:lang="en">GATE cutoff score for admission</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#tuitionFee">
+    <rdfs:label xml:lang="en">tuitionFee</rdfs:label>
+    <rdfs:comment xml:lang="en">Tuition fee amount</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#feeCurrency">
+    <rdfs:label xml:lang="en">feeCurrency</rdfs:label>
+    <rdfs:comment xml:lang="en">Currency of the fee (INR, USD, etc.)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       DATA PROPERTIES - Course Properties
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#courseCode">
+    <rdfs:label xml:lang="en">courseCode</rdfs:label>
+    <rdfs:comment xml:lang="en">Course code identifier</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Course"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#courseName">
+    <rdfs:label xml:lang="en">courseName</rdfs:label>
+    <rdfs:comment xml:lang="en">Full name of the course</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#credits">
+    <rdfs:label xml:lang="en">credits</rdfs:label>
+    <rdfs:comment xml:lang="en">Number of credits for the course</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#courseLevel">
+    <rdfs:label xml:lang="en">courseLevel</rdfs:label>
+    <rdfs:comment xml:lang="en">Level: Undergraduate, Postgraduate, etc.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#courseType">
+    <rdfs:label xml:lang="en">courseType</rdfs:label>
+    <rdfs:comment xml:lang="en">Course type: Core, Elective, Lab, Project, etc.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#semester">
+    <rdfs:label xml:lang="en">semester</rdfs:label>
+    <rdfs:comment xml:lang="en">Semester in which the course is offered</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#syllabus">
+    <rdfs:label xml:lang="en">syllabus</rdfs:label>
+    <rdfs:comment xml:lang="en">Course syllabus or topics covered</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#prerequisites">
+    <rdfs:label xml:lang="en">prerequisites</rdfs:label>
+    <rdfs:comment xml:lang="en">Prerequisite courses or knowledge</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       DATA PROPERTIES - Research Lab / Centre Properties
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#labName">
+    <rdfs:label xml:lang="en">labName</rdfs:label>
+    <rdfs:comment xml:lang="en">Name of the research lab</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#ResearchLab"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#centreName">
+    <rdfs:label xml:lang="en">centreName</rdfs:label>
+    <rdfs:comment xml:lang="en">Name of the research centre</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#ResearchCentre"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#centreAbbreviation">
+    <rdfs:label xml:lang="en">centreAbbreviation</rdfs:label>
+    <rdfs:comment xml:lang="en">Abbreviation of the research centre (e.g., CVIT, LTRC)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#centreURL">
+    <rdfs:label xml:lang="en">centreURL</rdfs:label>
+    <rdfs:comment xml:lang="en">Research centre website URL</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#researchFocus">
+    <rdfs:label xml:lang="en">researchFocus</rdfs:label>
+    <rdfs:comment xml:lang="en">Research focus areas of a lab or centre</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       DATA PROPERTIES - Publication Properties
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#publicationTitle">
+    <rdfs:label xml:lang="en">publicationTitle</rdfs:label>
+    <rdfs:comment xml:lang="en">Title of the publication</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Publication"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#publicationYear">
+    <rdfs:label xml:lang="en">publicationYear</rdfs:label>
+    <rdfs:comment xml:lang="en">Year of publication</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#venue">
+    <rdfs:label xml:lang="en">venue</rdfs:label>
+    <rdfs:comment xml:lang="en">Publication venue (journal name, conference name)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#doi">
+    <rdfs:label xml:lang="en">doi</rdfs:label>
+    <rdfs:comment xml:lang="en">Digital Object Identifier</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#isbn">
+    <rdfs:label xml:lang="en">isbn</rdfs:label>
+    <rdfs:comment xml:lang="en">ISBN number</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#issn">
+    <rdfs:label xml:lang="en">issn</rdfs:label>
+    <rdfs:comment xml:lang="en">ISSN number</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#abstract">
+    <rdfs:label xml:lang="en">abstract</rdfs:label>
+    <rdfs:comment xml:lang="en">Abstract of the publication</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#keywords">
+    <rdfs:label xml:lang="en">keywords</rdfs:label>
+    <rdfs:comment xml:lang="en">Keywords associated with the publication</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       DATA PROPERTIES - Research Project Properties
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#projectTitle">
+    <rdfs:label xml:lang="en">projectTitle</rdfs:label>
+    <rdfs:comment xml:lang="en">Title of the research project</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#ResearchProject"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#fundingAmount">
+    <rdfs:label xml:lang="en">fundingAmount</rdfs:label>
+    <rdfs:comment xml:lang="en">Amount of funding received</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#fundingAgency">
+    <rdfs:label xml:lang="en">fundingAgency</rdfs:label>
+    <rdfs:comment xml:lang="en">Agency providing the funding (DST, SERB, DRDO, etc.)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#startDate">
+    <rdfs:label xml:lang="en">startDate</rdfs:label>
+    <rdfs:comment xml:lang="en">Start date</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#endDate">
+    <rdfs:label xml:lang="en">endDate</rdfs:label>
+    <rdfs:comment xml:lang="en">End date</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </owl:DatatypeProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       DATA PROPERTIES - Patent Properties
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#patentNumber">
+    <rdfs:label xml:lang="en">patentNumber</rdfs:label>
+    <rdfs:comment xml:lang="en">Patent number</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Patent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#patentStatus">
+    <rdfs:label xml:lang="en">patentStatus</rdfs:label>
+    <rdfs:comment xml:lang="en">Patent status (Filed, Granted, Published, etc.)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       DATA PROPERTIES - Placement Properties
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#placementYear">
+    <rdfs:label xml:lang="en">placementYear</rdfs:label>
+    <rdfs:comment xml:lang="en">Year of the placement record</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Placement"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#totalOffers">
+    <rdfs:label xml:lang="en">totalOffers</rdfs:label>
+    <rdfs:comment xml:lang="en">Total number of offers made</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#studentsPlaced">
+    <rdfs:label xml:lang="en">studentsPlaced</rdfs:label>
+    <rdfs:comment xml:lang="en">Number of students placed</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#placementPercentage">
+    <rdfs:label xml:lang="en">placementPercentage</rdfs:label>
+    <rdfs:comment xml:lang="en">Placement percentage</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#highestPackage">
+    <rdfs:label xml:lang="en">highestPackage</rdfs:label>
+    <rdfs:comment xml:lang="en">Highest CTC / package offered</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#averagePackage">
+    <rdfs:label xml:lang="en">averagePackage</rdfs:label>
+    <rdfs:comment xml:lang="en">Average CTC / package</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#medianPackage">
+    <rdfs:label xml:lang="en">medianPackage</rdfs:label>
+    <rdfs:comment xml:lang="en">Median CTC / package</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#companiesVisited">
+    <rdfs:label xml:lang="en">companiesVisited</rdfs:label>
+    <rdfs:comment xml:lang="en">Number of companies that visited for placements</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#topDomains">
+    <rdfs:label xml:lang="en">topDomains</rdfs:label>
+    <rdfs:comment xml:lang="en">Top hiring domains / sectors</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#recruiterName">
+    <rdfs:label xml:lang="en">recruiterName</rdfs:label>
+    <rdfs:comment xml:lang="en">Name of the recruiting company</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Recruiter"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#recruiterType">
+    <rdfs:label xml:lang="en">recruiterType</rdfs:label>
+    <rdfs:comment xml:lang="en">Type of recruiter (Product, Service, Startup, etc.)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#industry">
+    <rdfs:label xml:lang="en">industry</rdfs:label>
+    <rdfs:comment xml:lang="en">Industry sector</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#partnerType">
+    <rdfs:label xml:lang="en">partnerType</rdfs:label>
+    <rdfs:comment xml:lang="en">Type of industry partnership (Research, Funding, Hiring, Founding, etc.)</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#IndustryPartner"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       DATA PROPERTIES - Facility Properties
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#facilityName">
+    <rdfs:label xml:lang="en">facilityName</rdfs:label>
+    <rdfs:comment xml:lang="en">Name of the facility</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Facility"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#facilityType">
+    <rdfs:label xml:lang="en">facilityType</rdfs:label>
+    <rdfs:comment xml:lang="en">Type of facility (Academic, Residential, Sports, Medical, Food, Innovation)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#capacity">
+    <rdfs:label xml:lang="en">capacity</rdfs:label>
+    <rdfs:comment xml:lang="en">Capacity (number of people, seats, beds, etc.)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#area">
+    <rdfs:label xml:lang="en">area</rdfs:label>
+    <rdfs:comment xml:lang="en">Area or size of the facility</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#description">
+    <rdfs:label xml:lang="en">description</rdfs:label>
+    <rdfs:comment xml:lang="en">Detailed description</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#operatingHours">
+    <rdfs:label xml:lang="en">operatingHours</rdfs:label>
+    <rdfs:comment xml:lang="en">Operating hours or timings</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       DATA PROPERTIES - Accreditation Properties
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#accreditationBody">
+    <rdfs:label xml:lang="en">accreditationBody</rdfs:label>
+    <rdfs:comment xml:lang="en">Name of the accrediting body (NAAC, NBA, NIRF, etc.)</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Accreditation"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#accreditationGrade">
+    <rdfs:label xml:lang="en">accreditationGrade</rdfs:label>
+    <rdfs:comment xml:lang="en">Grade received (A++, A+, A, B+, etc.)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#accreditationScore">
+    <rdfs:label xml:lang="en">accreditationScore</rdfs:label>
+    <rdfs:comment xml:lang="en">Numeric score received</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#accreditationYear">
+    <rdfs:label xml:lang="en">accreditationYear</rdfs:label>
+    <rdfs:comment xml:lang="en">Year of accreditation</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#validUntil">
+    <rdfs:label xml:lang="en">validUntil</rdfs:label>
+    <rdfs:comment xml:lang="en">Validity end date</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#rankPosition">
+    <rdfs:label xml:lang="en">rankPosition</rdfs:label>
+    <rdfs:comment xml:lang="en">Rank position number</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#rankingBody">
+    <rdfs:label xml:lang="en">rankingBody</rdfs:label>
+    <rdfs:comment xml:lang="en">Name of the ranking organization</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#rankingCategory">
+    <rdfs:label xml:lang="en">rankingCategory</rdfs:label>
+    <rdfs:comment xml:lang="en">Ranking category: Overall, Engineering, Management, etc.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       DATA PROPERTIES - Event Properties
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#eventName">
+    <rdfs:label xml:lang="en">eventName</rdfs:label>
+    <rdfs:comment xml:lang="en">Name of the event</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Event"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#eventType">
+    <rdfs:label xml:lang="en">eventType</rdfs:label>
+    <rdfs:comment xml:lang="en">Type: Conference, Workshop, Seminar, Cultural, Sports, etc.</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#eventDate">
+    <rdfs:label xml:lang="en">eventDate</rdfs:label>
+    <rdfs:comment xml:lang="en">Date of the event</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#eventVenue">
+    <rdfs:label xml:lang="en">eventVenue</rdfs:label>
+    <rdfs:comment xml:lang="en">Venue or location of the event</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#frequency">
+    <rdfs:label xml:lang="en">frequency</rdfs:label>
+    <rdfs:comment xml:lang="en">Frequency of occurrence (Annual, Bi-annual, Monthly, etc.)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#attendees">
+    <rdfs:label xml:lang="en">attendees</rdfs:label>
+    <rdfs:comment xml:lang="en">Number of attendees</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </owl:DatatypeProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       DATA PROPERTIES - Award Properties
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#awardName">
+    <rdfs:label xml:lang="en">awardName</rdfs:label>
+    <rdfs:comment xml:lang="en">Name of the award</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Award"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#awardYear">
+    <rdfs:label xml:lang="en">awardYear</rdfs:label>
+    <rdfs:comment xml:lang="en">Year the award was received</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#gYear"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#awardingBody">
+    <rdfs:label xml:lang="en">awardingBody</rdfs:label>
+    <rdfs:comment xml:lang="en">Organization that granted the award</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#awardCategory">
+    <rdfs:label xml:lang="en">awardCategory</rdfs:label>
+    <rdfs:comment xml:lang="en">Category of the award</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       DATA PROPERTIES - Generic Properties
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#title">
+    <rdfs:label xml:lang="en">title</rdfs:label>
+    <rdfs:comment xml:lang="en">Generic title property</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#name">
+    <rdfs:label xml:lang="en">name</rdfs:label>
+    <rdfs:comment xml:lang="en">Generic name property</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#shortName">
+    <rdfs:label xml:lang="en">shortName</rdfs:label>
+    <rdfs:comment xml:lang="en">Short name or abbreviation</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#status">
+    <rdfs:label xml:lang="en">status</rdfs:label>
+    <rdfs:comment xml:lang="en">Status (Active, Inactive, Pending, etc.)</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#remarks">
+    <rdfs:label xml:lang="en">remarks</rdfs:label>
+    <rdfs:comment xml:lang="en">Additional remarks or notes</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#url">
+    <rdfs:label xml:lang="en">url</rdfs:label>
+    <rdfs:comment xml:lang="en">URL link</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#linkedIn">
+    <rdfs:label xml:lang="en">linkedIn</rdfs:label>
+    <rdfs:comment xml:lang="en">LinkedIn profile URL</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#twitter">
+    <rdfs:label xml:lang="en">twitter</rdfs:label>
+    <rdfs:comment xml:lang="en">Twitter/X handle or URL</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#facebook">
+    <rdfs:label xml:lang="en">facebook</rdfs:label>
+    <rdfs:comment xml:lang="en">Facebook page or profile URL</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </owl:DatatypeProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       OBJECT PROPERTIES - Institutional Relationships
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#hasDepartment">
+    <rdfs:label xml:lang="en">hasDepartment</rdfs:label>
+    <rdfs:comment xml:lang="en">Institution has a department</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Institution"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Department"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#hasSchool">
+    <rdfs:label xml:lang="en">hasSchool</rdfs:label>
+    <rdfs:comment xml:lang="en">Institution has a school/college</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Institution"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#School"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#belongsToInstitution">
+    <rdfs:label xml:lang="en">belongsToInstitution</rdfs:label>
+    <rdfs:comment xml:lang="en">Entity belongs to an institution</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Institution"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/mowl#hasDepartment"/>
+  </owl:ObjectProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       OBJECT PROPERTIES - Faculty Relationships
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#hasFaculty">
+    <rdfs:label xml:lang="en">hasFaculty</rdfs:label>
+    <rdfs:comment xml:lang="en">Institution/Department has a faculty member</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Faculty"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#belongsToDepartment">
+    <rdfs:label xml:lang="en">belongsToDepartment</rdfs:label>
+    <rdfs:comment xml:lang="en">Faculty/Person belongs to a department</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Person"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Department"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#worksAt">
+    <rdfs:label xml:lang="en">worksAt</rdfs:label>
+    <rdfs:comment xml:lang="en">Person works at an institution</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Person"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Institution"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#headOfDepartment">
+    <rdfs:label xml:lang="en">headOfDepartment</rdfs:label>
+    <rdfs:comment xml:lang="en">Head/Chair of a department</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Department"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Faculty"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#directorOf">
+    <rdfs:label xml:lang="en">directorOf</rdfs:label>
+    <rdfs:comment xml:lang="en">Director of the institution or research centre</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Faculty"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#directedBy">
+    <rdfs:label xml:lang="en">directedBy</rdfs:label>
+    <rdfs:comment xml:lang="en">Research centre is directed by a faculty member</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#ResearchCentre"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Faculty"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#deanOf">
+    <rdfs:label xml:lang="en">deanOf</rdfs:label>
+    <rdfs:comment xml:lang="en">Dean of a school or faculty</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Faculty"/>
+  </owl:ObjectProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       OBJECT PROPERTIES - Academic Program Relationships
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#offersProgram">
+    <rdfs:label xml:lang="en">offersProgram</rdfs:label>
+    <rdfs:comment xml:lang="en">Department/Institution offers a program</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Program"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#offeredBy">
+    <rdfs:label xml:lang="en">offeredBy</rdfs:label>
+    <rdfs:comment xml:lang="en">Program is offered by a department</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Program"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Department"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#hasCourse">
+    <rdfs:label xml:lang="en">hasCourse</rdfs:label>
+    <rdfs:comment xml:lang="en">Program/Department has a course</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Course"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#partOfProgram">
+    <rdfs:label xml:lang="en">partOfProgram</rdfs:label>
+    <rdfs:comment xml:lang="en">Course is part of a program</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Course"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Program"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#teaches">
+    <rdfs:label xml:lang="en">teaches</rdfs:label>
+    <rdfs:comment xml:lang="en">Faculty teaches a course</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Faculty"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Course"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#taughtBy">
+    <rdfs:label xml:lang="en">taughtBy</rdfs:label>
+    <rdfs:comment xml:lang="en">Course is taught by a faculty member</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Course"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Faculty"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#taughtInDepartment">
+    <rdfs:label xml:lang="en">taughtInDepartment</rdfs:label>
+    <rdfs:comment xml:lang="en">Course is taught in a department</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Course"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Department"/>
+  </owl:ObjectProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       OBJECT PROPERTIES - Student Relationships
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#enrolledIn">
+    <rdfs:label xml:lang="en">enrolledIn</rdfs:label>
+    <rdfs:comment xml:lang="en">Student is enrolled in a program</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Student"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Program"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#hasStudent">
+    <rdfs:label xml:lang="en">hasStudent</rdfs:label>
+    <rdfs:comment xml:lang="en">Program/Department has a student</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Student"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#advisedBy">
+    <rdfs:label xml:lang="en">advisedBy</rdfs:label>
+    <rdfs:comment xml:lang="en">Student is advised by a faculty member</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Student"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Faculty"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#advises">
+    <rdfs:label xml:lang="en">advises</rdfs:label>
+    <rdfs:comment xml:lang="en">Faculty advises a student</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Faculty"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Student"/>
+  </owl:ObjectProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       OBJECT PROPERTIES - Research Relationships
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#hasLab">
+    <rdfs:label xml:lang="en">hasLab</rdfs:label>
+    <rdfs:comment xml:lang="en">Department/Institution has a research lab</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#ResearchLab"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#hasCentre">
+    <rdfs:label xml:lang="en">hasCentre</rdfs:label>
+    <rdfs:comment xml:lang="en">Institution has a research centre</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#ResearchCentre"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#headsLab">
+    <rdfs:label xml:lang="en">headsLab</rdfs:label>
+    <rdfs:comment xml:lang="en">Faculty heads a research lab</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Faculty"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#ResearchLab"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#memberOf">
+    <rdfs:label xml:lang="en">memberOf</rdfs:label>
+    <rdfs:comment xml:lang="en">Person is a member of a lab or centre</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Person"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#hasMember">
+    <rdfs:label xml:lang="en">hasMember</rdfs:label>
+    <rdfs:comment xml:lang="en">Lab/Centre has a member</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Person"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#authored">
+    <rdfs:label xml:lang="en">authored</rdfs:label>
+    <rdfs:comment xml:lang="en">Person authored a publication</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Person"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Publication"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#authoredBy">
+    <rdfs:label xml:lang="en">authoredBy</rdfs:label>
+    <rdfs:comment xml:lang="en">Publication authored by a person</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Publication"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Person"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#collaboratesWith">
+    <rdfs:label xml:lang="en">collaboratesWith</rdfs:label>
+    <rdfs:comment xml:lang="en">Person collaborates with another person</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Person"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Person"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#hasProject">
+    <rdfs:label xml:lang="en">hasProject</rdfs:label>
+    <rdfs:comment xml:lang="en">Lab/Faculty has a research project</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#ResearchProject"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#principalInvestigator">
+    <rdfs:label xml:lang="en">principalInvestigator</rdfs:label>
+    <rdfs:comment xml:lang="en">Principal investigator of a project</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#ResearchProject"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Faculty"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#coPrincipalInvestigator">
+    <rdfs:label xml:lang="en">coPrincipalInvestigator</rdfs:label>
+    <rdfs:comment xml:lang="en">Co-principal investigator of a project</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#ResearchProject"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Faculty"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#fundedBy">
+    <rdfs:label xml:lang="en">fundedBy</rdfs:label>
+    <rdfs:comment xml:lang="en">Project is funded by an organization</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#ResearchProject"/>
+  </owl:ObjectProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       OBJECT PROPERTIES - Placement and Industry Relationships
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#hasPlacementRecord">
+    <rdfs:label xml:lang="en">hasPlacementRecord</rdfs:label>
+    <rdfs:comment xml:lang="en">Institution/Department has a placement record</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Placement"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#placedAt">
+    <rdfs:label xml:lang="en">placedAt</rdfs:label>
+    <rdfs:comment xml:lang="en">Student was placed at a company</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Student"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Recruiter"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#recruitedFrom">
+    <rdfs:label xml:lang="en">recruitedFrom</rdfs:label>
+    <rdfs:comment xml:lang="en">Company recruited from an institution</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Recruiter"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Institution"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#hasIndustryPartner">
+    <rdfs:label xml:lang="en">hasIndustryPartner</rdfs:label>
+    <rdfs:comment xml:lang="en">Institution has an industry partner</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Institution"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#IndustryPartner"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#partnersWithInstitution">
+    <rdfs:label xml:lang="en">partnersWithInstitution</rdfs:label>
+    <rdfs:comment xml:lang="en">Industry partner collaborates with institution</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#IndustryPartner"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Institution"/>
+  </owl:ObjectProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       OBJECT PROPERTIES - Facility and Infrastructure Relationships
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#hasFacility">
+    <rdfs:label xml:lang="en">hasFacility</rdfs:label>
+    <rdfs:comment xml:lang="en">Institution has a facility</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Institution"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Facility"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#locatedAt">
+    <rdfs:label xml:lang="en">locatedAt</rdfs:label>
+    <rdfs:comment xml:lang="en">Entity is located at an institution or facility</rdfs:comment>
+  </owl:ObjectProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       OBJECT PROPERTIES - Accreditation and Quality Relationships
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#accreditedBy">
+    <rdfs:label xml:lang="en">accreditedBy</rdfs:label>
+    <rdfs:comment xml:lang="en">Institution/Program is accredited by a body</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Accreditation"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#rankedBy">
+    <rdfs:label xml:lang="en">rankedBy</rdfs:label>
+    <rdfs:comment xml:lang="en">Institution is ranked by a ranking body</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Ranking"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#receivedAward">
+    <rdfs:label xml:lang="en">receivedAward</rdfs:label>
+    <rdfs:comment xml:lang="en">Entity received an award</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Award"/>
+  </owl:ObjectProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       OBJECT PROPERTIES - Event and Activity Relationships
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#organizesEvent">
+    <rdfs:label xml:lang="en">organizesEvent</rdfs:label>
+    <rdfs:comment xml:lang="en">Entity organizes an event</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Event"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#organizedBy">
+    <rdfs:label xml:lang="en">organizedBy</rdfs:label>
+    <rdfs:comment xml:lang="en">Event is organized by an entity</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Event"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#participatesIn">
+    <rdfs:label xml:lang="en">participatesIn</rdfs:label>
+    <rdfs:comment xml:lang="en">Person participates in an event or activity</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Person"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#speakerAt">
+    <rdfs:label xml:lang="en">speakerAt</rdfs:label>
+    <rdfs:comment xml:lang="en">Person is a speaker at an event</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Person"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Event"/>
+  </owl:ObjectProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       OBJECT PROPERTIES - Student Club and Organization Relationships
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#hasClub">
+    <rdfs:label xml:lang="en">hasClub</rdfs:label>
+    <rdfs:comment xml:lang="en">Institution has a student club</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Institution"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#StudentClub"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#presidentOf">
+    <rdfs:label xml:lang="en">presidentOf</rdfs:label>
+    <rdfs:comment xml:lang="en">Student is president of a club</rdfs:comment>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/mowl#Student"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#StudentClub"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#facultyAdvisor">
+    <rdfs:label xml:lang="en">facultyAdvisor</rdfs:label>
+    <rdfs:comment xml:lang="en">Faculty advisor of a club or organization</rdfs:comment>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/mowl#Faculty"/>
+  </owl:ObjectProperty>
+
+  <!-- ════════════════════════════════════════════════════════════════════════
+       OBJECT PROPERTIES - Generic Relationships
+  ════════════════════════════════════════════════════════════════════════ -->
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#relatedTo">
+    <rdfs:label xml:lang="en">relatedTo</rdfs:label>
+    <rdfs:comment xml:lang="en">Generic relationship between entities</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#partOf">
+    <rdfs:label xml:lang="en">partOf</rdfs:label>
+    <rdfs:comment xml:lang="en">Entity is part of another entity</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#hasPart">
+    <rdfs:label xml:lang="en">hasPart</rdfs:label>
+    <rdfs:comment xml:lang="en">Entity has a part</rdfs:comment>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/mowl#partOf"/>
+  </owl:ObjectProperty>
+
+</rdf:RDF>
