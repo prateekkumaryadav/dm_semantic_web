@@ -22,6 +22,7 @@
     <owl:imports rdf:resource="http://www.semanticweb.org/mowl#"/>
     <owl:imports rdf:resource="http://www.iiitb.ac.in/ontology/IIITB"/>
     <owl:imports rdf:resource="http://www.iiitd.ac.in/ontology/IIITD"/>
+    <owl:imports rdf:resource="http://www.iiith.ac.in/ontology/IIITH"/>
   </owl:Ontology>
 
   <!-- ╔══════════════════════════════════════════════════════════════════════╗
@@ -73,6 +74,36 @@
   <!-- h_Facility → Facility -->
   <owl:Class rdf:about="http://www.semanticweb.org/mowl#h_Facility">
     <owl:equivalentClass rdf:resource="http://www.semanticweb.org/mowl#Facility"/>
+  </owl:Class>
+
+  <!-- h_Placement → Placement -->
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#h_Placement">
+    <owl:equivalentClass rdf:resource="http://www.semanticweb.org/mowl#Placement"/>
+  </owl:Class>
+
+  <!-- h_Recruiter → Recruiter -->
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#h_Recruiter">
+    <owl:equivalentClass rdf:resource="http://www.semanticweb.org/mowl#Recruiter"/>
+  </owl:Class>
+
+  <!-- h_Award → Award -->
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#h_Award">
+    <owl:equivalentClass rdf:resource="http://www.semanticweb.org/mowl#Award"/>
+  </owl:Class>
+
+  <!-- h_Accreditation → Accreditation -->
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#h_Accreditation">
+    <owl:equivalentClass rdf:resource="http://www.semanticweb.org/mowl#Accreditation"/>
+  </owl:Class>
+
+  <!-- h_Publication → Publication -->
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#h_Publication">
+    <owl:equivalentClass rdf:resource="http://www.semanticweb.org/mowl#Publication"/>
+  </owl:Class>
+
+  <!-- h_ResearchLab → ResearchLab -->
+  <owl:Class rdf:about="http://www.semanticweb.org/mowl#h_ResearchLab">
+    <owl:equivalentClass rdf:resource="http://www.semanticweb.org/mowl#ResearchLab"/>
   </owl:Class>
 
   <!-- ────────────────────────────────────────────────────────────────────────
@@ -422,6 +453,108 @@
 
   <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_programType">
     <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#programType"/>
+  </owl:DatatypeProperty>
+
+  <!-- Placement Data Properties -->
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_hasPlacementYear">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#placementYear"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_hasTotalOffers">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#totalOffers"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_hasStudentsPlaced">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#studentsPlaced"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_hasHighestCTC">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#highestPackage"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_hasAverageCTC">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#averagePackage"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_hasMedianCTC">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#medianPackage"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_hasPlacementPercentage">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#placementPercentage"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_hasCompaniesVisited">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#companiesVisited"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_hasTopDomains">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#topDomains"/>
+  </owl:DatatypeProperty>
+
+  <!-- Recruiter Data Properties -->
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_recruiterName">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#recruiterName"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_recruiterType">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#recruiterType"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_industry">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#industry"/>
+  </owl:DatatypeProperty>
+
+  <!-- Award Data Properties -->
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_awardName">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#awardName"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_awardYear">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#awardYear"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_awardingBody">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#awardingBody"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_awardCategory">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#awardCategory"/>
+  </owl:DatatypeProperty>
+
+  <!-- Accreditation Data Properties -->
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_accreditationBody">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#accreditationBody"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_accreditationGrade">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#accreditationGrade"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_accreditationScore">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#accreditationScore"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_accreditationYear">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#accreditationYear"/>
+  </owl:DatatypeProperty>
+
+  <!-- Publication Data Properties -->
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_publicationTitle">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#publicationTitle"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_publicationYear">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#publicationYear"/>
+  </owl:DatatypeProperty>
+
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_venue">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#venue"/>
+  </owl:DatatypeProperty>
+
+  <!-- Research Lab Data Properties -->
+  <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/mowl#h_labName">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#labName"/>
   </owl:DatatypeProperty>
 
   <!-- ────────────────────────────────────────────────────────────────────────
@@ -905,6 +1038,31 @@
 
   <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#h_offeredByDepartment">
     <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#offeredBy"/>
+  </owl:ObjectProperty>
+
+  <!-- Placement Object Properties -->
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#h_hasPlacementRecord">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#hasPlacementRecord"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#h_recruitedFrom">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#recruitedFrom"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#h_receivedAward">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#receivedAward"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#h_accreditedBy">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#accreditedBy"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#h_authored">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#authored"/>
+  </owl:ObjectProperty>
+
+  <owl:ObjectProperty rdf:about="http://www.semanticweb.org/mowl#h_hasLab">
+    <owl:equivalentProperty rdf:resource="http://www.semanticweb.org/mowl#hasLab"/>
   </owl:ObjectProperty>
 
   <!-- ────────────────────────────────────────────────────────────────────────

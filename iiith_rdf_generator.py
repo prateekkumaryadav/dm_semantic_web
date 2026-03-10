@@ -13,7 +13,7 @@ from rdflib.namespace import FOAF, DCTERMS
 # NAMESPACES
 # ──────────────────────────────────────────────
 # Main namespace for the IIITH ontology
-IIITH = Namespace("http://www.semanticweb.org/iiith#")
+IIITH = Namespace("http://www.iiith.ac.in/ontology/IIITH#")
 # Master OWL namespace (shared vocabulary across all 3 IIITs)
 MOWL = Namespace("http://www.semanticweb.org/mowl#")
 
@@ -42,7 +42,7 @@ def build_ontology(data):
     # ──────────────────────────────────────────
     # ONTOLOGY DECLARATION
     # ──────────────────────────────────────────
-    onto_uri = URIRef("http://www.semanticweb.org/iiith")
+    onto_uri = URIRef("http://www.iiith.ac.in/ontology/IIITH")
     g.add((onto_uri, RDF.type, OWL.Ontology))
     g.add((onto_uri, RDFS.label, Literal("IIIT Hyderabad Ontology")))
     g.add((onto_uri, RDFS.comment, Literal("Ontology for IIIT Hyderabad containing institutional data including departments, faculty, programs, courses, research centres, events and facilities.")))
@@ -63,6 +63,12 @@ def build_ontology(data):
         "h_ResearchCentre": "A research centre or lab within the institution",
         "h_Event": "An event or activity organized by the institution",
         "h_Facility": "A facility / infrastructure available at the institution",
+        "h_Placement": "Placement record for a particular year",
+        "h_Recruiter": "A company that recruits from the institution",
+        "h_Award": "An award or recognition received",
+        "h_Accreditation": "An accreditation granted by an accrediting body",
+        "h_Publication": "A research publication",
+        "h_ResearchLab": "A research laboratory within a department",
     }
 
     for cls_name, comment in classes.items():
@@ -119,6 +125,35 @@ def build_ontology(data):
         "h_eventType": ("Type of event/facility", XSD.string),
         "h_description": ("Description", XSD.string),
         "h_frequency": ("Frequency of occurrence", XSD.string),
+
+        "h_hasPlacementYear": ("Year of the placement record", XSD.gYear),
+        "h_hasTotalOffers": ("Total number of offers made", XSD.integer),
+        "h_hasStudentsPlaced": ("Number of students placed", XSD.integer),
+        "h_hasPlacementPercentage": ("Placement percentage", XSD.decimal),
+        "h_hasHighestCTC": ("Highest CTC / package offered", XSD.string),
+        "h_hasAverageCTC": ("Average CTC / package", XSD.string),
+        "h_hasMedianCTC": ("Median CTC / package", XSD.string),
+        "h_hasCompaniesVisited": ("Number of companies that visited for placements", XSD.integer),
+        "h_hasTopDomains": ("Top hiring domains / sectors", XSD.string),
+        "h_recruiterName": ("Name of the recruiting company", XSD.string),
+        "h_recruiterType": ("Type of recruiter (Product, Service, Startup, etc.)", XSD.string),
+        "h_industry": ("Industry sector", XSD.string),
+
+        "h_awardName": ("Name of the award", XSD.string),
+        "h_awardYear": ("Year the award was received", XSD.gYear),
+        "h_awardingBody": ("Organization that granted the award", XSD.string),
+        "h_awardCategory": ("Category of the award", XSD.string),
+
+        "h_accreditationBody": ("Name of the accrediting body", XSD.string),
+        "h_accreditationGrade": ("Grade received", XSD.string),
+        "h_accreditationScore": ("Numeric score received", XSD.string),
+        "h_accreditationYear": ("Year of accreditation", XSD.gYear),
+
+        "h_publicationTitle": ("Title of the publication", XSD.string),
+        "h_publicationYear": ("Year of publication", XSD.gYear),
+        "h_venue": ("Publication venue", XSD.string),
+
+        "h_labName": ("Name of the research lab", XSD.string),
     }
 
     for prop_name, (comment, datatype) in datatype_props.items():
@@ -146,6 +181,12 @@ def build_ontology(data):
         "h_headedBy": ("h_Department", "h_Faculty", "Department is headed by a faculty member"),
         "h_directedBy": ("h_ResearchCentre", "h_Faculty", "Research centre is directed by a faculty member"),
         "h_directorOf": ("h_Institution", "h_Faculty", "Director of the institution"),
+        "h_hasPlacementRecord": ("h_Institution", "h_Placement", "Institution has a placement record"),
+        "h_recruitedFrom": ("h_Recruiter", "h_Institution", "Company recruited from an institution"),
+        "h_receivedAward": ("h_Institution", "h_Award", "Institution received an award"),
+        "h_accreditedBy": ("h_Institution", "h_Accreditation", "Institution is accredited by a body"),
+        "h_authored": ("h_Faculty", "h_Publication", "Faculty authored a publication"),
+        "h_hasLab": ("h_Department", "h_ResearchLab", "Department has a research lab"),
     }
 
     for prop_name, (domain, range_, comment) in object_props.items():
@@ -323,6 +364,108 @@ def build_ontology(data):
         g.add((item_uri, MOWL.h_description, Literal(item["description"])))
         if item.get("frequency"):
             g.add((item_uri, MOWL.h_frequency, Literal(item["frequency"])))
+
+    # 8. PLACEMENTS
+    for placement in data.get("placements", []):
+        uri_frag = sanitize_uri(f"Placement_{placement['year']}")
+        pl_uri = IIITH[uri_frag]
+
+        g.add((pl_uri, RDF.type, MOWL.h_Placement))
+        g.add((pl_uri, RDF.type, OWL.NamedIndividual))
+        g.add((pl_uri, RDFS.label, Literal(f"IIITH Placement {placement['year']}")))
+        g.add((pl_uri, MOWL.h_hasPlacementYear, Literal(placement["year"], datatype=XSD.gYear)))
+        g.add((pl_uri, MOWL.h_hasHighestCTC, Literal(placement["highest_package"])))
+        g.add((pl_uri, MOWL.h_hasAverageCTC, Literal(placement["average_package"])))
+        g.add((pl_uri, MOWL.h_hasMedianCTC, Literal(placement["median_package"])))
+        g.add((pl_uri, MOWL.h_hasPlacementPercentage, Literal(placement["placement_percentage"], datatype=XSD.decimal)))
+        g.add((pl_uri, MOWL.h_hasCompaniesVisited, Literal(placement["companies_visited"], datatype=XSD.integer)))
+        g.add((pl_uri, MOWL.h_hasTotalOffers, Literal(placement["total_offers"], datatype=XSD.integer)))
+        g.add((pl_uri, MOWL.h_hasStudentsPlaced, Literal(placement["students_placed"], datatype=XSD.integer)))
+        g.add((pl_uri, MOWL.h_hasTopDomains, Literal(placement["top_domains"])))
+
+        # Link institution -> placement record
+        g.add((inst_uri, MOWL.h_hasPlacementRecord, pl_uri))
+
+    # 9. RECRUITERS
+    for recruiter in data.get("recruiters", []):
+        uri_frag = sanitize_uri(recruiter["name"])
+        rec_uri = IIITH[f"Recruiter_{uri_frag}"]
+
+        g.add((rec_uri, RDF.type, MOWL.h_Recruiter))
+        g.add((rec_uri, RDF.type, OWL.NamedIndividual))
+        g.add((rec_uri, RDFS.label, Literal(recruiter["name"])))
+        g.add((rec_uri, MOWL.h_recruiterName, Literal(recruiter["name"])))
+        g.add((rec_uri, MOWL.h_recruiterType, Literal(recruiter["type"])))
+        g.add((rec_uri, MOWL.h_industry, Literal(recruiter["industry"])))
+
+        # Link recruiter -> institution
+        g.add((rec_uri, MOWL.h_recruitedFrom, inst_uri))
+
+    # 10. AWARDS
+    for award in data.get("awards", []):
+        uri_frag = sanitize_uri(award["name"])
+        aw_uri = IIITH[f"Award_{uri_frag}"]
+
+        g.add((aw_uri, RDF.type, MOWL.h_Award))
+        g.add((aw_uri, RDF.type, OWL.NamedIndividual))
+        g.add((aw_uri, RDFS.label, Literal(award["name"])))
+        g.add((aw_uri, MOWL.h_awardName, Literal(award["name"])))
+        g.add((aw_uri, MOWL.h_awardYear, Literal(award["year"], datatype=XSD.gYear)))
+        g.add((aw_uri, MOWL.h_awardingBody, Literal(award["awarding_body"])))
+        g.add((aw_uri, MOWL.h_awardCategory, Literal(award["category"])))
+
+        g.add((inst_uri, MOWL.h_receivedAward, aw_uri))
+
+    # 11. ACCREDITATIONS
+    for accred in data.get("accreditations", []):
+        uri_frag = sanitize_uri(f"{accred['body']}_{accred['year']}")
+        ac_uri = IIITH[f"Accreditation_{uri_frag}"]
+
+        g.add((ac_uri, RDF.type, MOWL.h_Accreditation))
+        g.add((ac_uri, RDF.type, OWL.NamedIndividual))
+        g.add((ac_uri, RDFS.label, Literal(f"{accred['body']} {accred['grade']} ({accred['year']})")))
+        g.add((ac_uri, MOWL.h_accreditationBody, Literal(accred["body"])))
+        g.add((ac_uri, MOWL.h_accreditationGrade, Literal(accred["grade"])))
+        g.add((ac_uri, MOWL.h_accreditationScore, Literal(accred["score"])))
+        g.add((ac_uri, MOWL.h_accreditationYear, Literal(accred["year"], datatype=XSD.gYear)))
+
+        g.add((inst_uri, MOWL.h_accreditedBy, ac_uri))
+
+    # 12. PUBLICATIONS
+    for pub in data.get("publications", []):
+        uri_frag = sanitize_uri(pub["title"])
+        pub_uri = IIITH[f"Publication_{uri_frag}"]
+
+        g.add((pub_uri, RDF.type, MOWL.h_Publication))
+        g.add((pub_uri, RDF.type, OWL.NamedIndividual))
+        g.add((pub_uri, RDFS.label, Literal(pub["title"])))
+        g.add((pub_uri, MOWL.h_publicationTitle, Literal(pub["title"])))
+        g.add((pub_uri, MOWL.h_publicationYear, Literal(pub["year"], datatype=XSD.gYear)))
+        g.add((pub_uri, MOWL.h_venue, Literal(pub["venue"])))
+
+        # Link author (if in faculty map)
+        author_name = pub.get("author", "")
+        if author_name and author_name in faculty_uri_map:
+            g.add((faculty_uri_map[author_name], MOWL.h_authored, pub_uri))
+
+    # 13. RESEARCH LABS
+    for lab in data.get("research_labs", []):
+        uri_frag = sanitize_uri(lab["name"])
+        lab_uri = IIITH[f"Lab_{uri_frag}"]
+
+        g.add((lab_uri, RDF.type, MOWL.h_ResearchLab))
+        g.add((lab_uri, RDF.type, OWL.NamedIndividual))
+        g.add((lab_uri, RDFS.label, Literal(lab["name"])))
+        g.add((lab_uri, MOWL.h_labName, Literal(lab["name"])))
+        g.add((lab_uri, MOWL.h_researchFocus, Literal(lab["focus"])))
+
+        # Link head
+        head_name = lab.get("head", "")
+        if head_name and head_name in faculty_uri_map:
+            g.add((lab_uri, MOWL.h_directedBy, faculty_uri_map[head_name]))
+
+        # Link institution -> lab
+        g.add((inst_uri, MOWL.h_hasLab, lab_uri))
 
     return g
 

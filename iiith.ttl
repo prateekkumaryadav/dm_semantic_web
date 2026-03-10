@@ -1,140 +1,451 @@
-@prefix iiith: <http://www.semanticweb.org/iiith#> .
+@prefix iiith: <http://www.iiith.ac.in/ontology/IIITH#> .
 @prefix mowl: <http://www.semanticweb.org/mowl#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<http://www.semanticweb.org/iiith> a owl:Ontology ;
+<http://www.iiith.ac.in/ontology/IIITH> a owl:Ontology ;
     rdfs:label "IIIT Hyderabad Ontology" ;
     rdfs:comment "Ontology for IIIT Hyderabad containing institutional data including departments, faculty, programs, courses, research centres, events and facilities." ;
     owl:imports <http://www.semanticweb.org/mowl> ;
     owl:versionInfo "1.0" .
 
-iiith:IIIT_Hyderabad a mowl:h_Institution,
+iiith:Publication_A_Survey_on_Visual_Transformer a mowl:h_Publication,
         owl:NamedIndividual ;
-    rdfs:label "International Institute of Information Technology, Hyderabad" ;
-    mowl:h_abbreviation "IIIT-H" ;
-    mowl:h_affiliation "Deemed to be University (under Section 3 of UGC Act 1956)" ;
-    mowl:h_campusArea "66 acres" ;
-    mowl:h_directorOf iiith:Faculty_P_J_Narayanan ;
-    mowl:h_establishedYear "1998"^^xsd:gYear ;
-    mowl:h_hasDepartment iiith:Dept_Center_for_VLSI_and_Embedded_Systems_Technology,
-        iiith:Dept_Cognitive_Science,
-        iiith:Dept_Computer_Science_and_Engineering,
-        iiith:Dept_Electronics_and_Communication_Engineering,
-        iiith:Dept_Exact_Humanities,
-        iiith:Dept_Language_Technologies_Research_Centre,
-        iiith:Dept_Mathematics ;
-    mowl:h_hasEvent iiith:Event_E_Summit,
-        iiith:Event_Felicity,
-        iiith:Event_Freshman_Orientation,
-        iiith:Event_Placement_Drive,
-        iiith:Event_R_D_Showcase,
-        iiith:Event_Tech_Talks_Series ;
-    mowl:h_hasFacility iiith:Facility_CIE_Centre_for_Innovation_and_Entrepreneurship,
-        iiith:Facility_Central_Library,
-        iiith:Facility_Health_Centre,
-        iiith:Facility_Himalaya_Building,
-        iiith:Facility_Sports_Complex,
-        iiith:Facility_T_Hub_nearby,
-        iiith:Facility_Vindhya_Building ;
-    mowl:h_hasFaculty iiith:Faculty_Abhijit_Sen,
-        iiith:Faculty_Aftab_M_Hussain,
-        iiith:Faculty_Anoop_M_Namboodiri,
-        iiith:Faculty_Avinash_Sharma,
-        iiith:Faculty_Bapi_Raju_Surampudi,
-        iiith:Faculty_C_V_Jawahar,
-        iiith:Faculty_Charu_Sharma,
-        iiith:Faculty_Dinesh_Babu_Jayagopi,
-        iiith:Faculty_Dipti_Misra_Sharma,
-        iiith:Faculty_Girish_Varma,
-        iiith:Faculty_Indranil_Chakrabarty,
-        iiith:Faculty_K_Sri_Rama_Murthy,
-        iiith:Faculty_Kamal_Karlapalem,
-        iiith:Faculty_Kamalakar_Karlapalem,
-        iiith:Faculty_Kannan_Srinathan,
-        iiith:Faculty_Kavita_Vemuri,
-        iiith:Faculty_Kiran_Kumar_Kuchi,
-        iiith:Faculty_Linga_Reddy_Cenkeramaddi,
-        iiith:Faculty_Makarand_Tapaswi,
-        iiith:Faculty_Manish_Shrivastava,
-        iiith:Faculty_Manohar_Kaul,
-        iiith:Faculty_Mohammed_Abdul_Qadeer,
-        iiith:Faculty_Nita_Parekh,
-        iiith:Faculty_P_J_Narayanan,
-        iiith:Faculty_Pavan_Kumar_Anasosalu,
-        iiith:Faculty_Ponnurangam_Kumaraguru,
-        iiith:Faculty_Praveen_Paruchuri,
-        iiith:Faculty_Radhika_Mamidi,
-        iiith:Faculty_Raj_Reddy,
-        iiith:Faculty_Ramesh_Loganathan,
-        iiith:Faculty_Renu_John,
-        iiith:Faculty_Sachin_Chaudhari,
-        iiith:Faculty_Sachin_Lodha,
-        iiith:Faculty_Saikrishna_Rajagopal,
-        iiith:Faculty_Santosh_Kumar_Vishvakarma,
-        iiith:Faculty_Shourya_Roy,
-        iiith:Faculty_Shreyas_Sen,
-        iiith:Faculty_Srijith_P_K,
-        iiith:Faculty_Suresh_Purini,
-        iiith:Faculty_Syed_Iqbal,
-        iiith:Faculty_Vasudeva_Varma,
-        iiith:Faculty_Venkatesh_Choppella,
-        iiith:Faculty_Vikram_Pudi,
-        iiith:Faculty_Vineet_Gandhi,
-        iiith:Faculty_Vishal_Patel,
-        iiith:Faculty_Viswanath_Gunturi ;
-    mowl:h_hasProgram iiith:Program_B_Tech_Hons_in_CSE,
-        iiith:Program_B_Tech_Hons_in_ECE,
-        iiith:Program_B_Tech_MS_Dual_Degree_in_CSE,
-        iiith:Program_B_Tech_MS_Dual_Degree_in_ECE,
-        iiith:Program_B_Tech_in_Computer_Science_and_Engineering,
-        iiith:Program_B_Tech_in_Electronics_and_Communication_Engineering,
-        iiith:Program_MS_by_Research_in_Cognitive_Science,
-        iiith:Program_MS_by_Research_in_Computational_Linguistics,
-        iiith:Program_MS_by_Research_in_Computer_Science,
-        iiith:Program_MS_by_Research_in_Electronics_and_Communication,
-        iiith:Program_MS_by_Research_in_Exact_Humanities,
-        iiith:Program_M_Tech_in_Computer_Science_PGSSP_CEEP,
-        iiith:Program_M_Tech_in_Computer_Science_and_Engineering,
-        iiith:Program_M_Tech_in_Electronics_and_Communication_Engineering,
-        iiith:Program_PhD_in_Cognitive_Science,
-        iiith:Program_PhD_in_Computational_Linguistics,
-        iiith:Program_PhD_in_Computer_Science_and_Engineering,
-        iiith:Program_PhD_in_Electronics_and_Communication_Engineering,
-        iiith:Program_PhD_in_Exact_Humanities,
-        iiith:Program_PhD_in_Mathematics ;
-    mowl:h_hasResearchCentre iiith:Centre_CCNSB,
-        iiith:Centre_CDE,
-        iiith:Centre_CSTAR,
-        iiith:Centre_CVEST,
-        iiith:Centre_CVIT,
-        iiith:Centre_IIIT_H,
-        iiith:Centre_KCIS,
-        iiith:Centre_LTRC,
-        iiith:Centre_MLL,
-        iiith:Centre_PreCog,
-        iiith:Centre_RRC,
-        iiith:Centre_SCRC,
-        iiith:Centre_SERC,
-        iiith:Centre_SPCRC ;
-    mowl:h_institutionName "International Institute of Information Technology, Hyderabad" ;
-    mowl:h_institutionType "Deemed University" ;
-    mowl:h_location "Gachibowli, Hyderabad, Telangana, India" ;
-    mowl:h_motto "Seek the truth and the truth shall set you free" ;
-    mowl:h_phone "+91-40-6653-1000" ;
-    mowl:h_pincode "500032" ;
-    mowl:h_ranking "Among top engineering institutes in India (NIRF)" ;
-    mowl:h_website "https://www.iiit.ac.in"^^xsd:anyURI .
+    rdfs:label "A Survey on Visual Transformer" ;
+    mowl:h_publicationTitle "A Survey on Visual Transformer" ;
+    mowl:h_publicationYear "2023"^^xsd:gYear ;
+    mowl:h_venue "IEEE TPAMI" .
+
+iiith:Publication_Attention_based_Medical_Image_Segmentation a mowl:h_Publication,
+        owl:NamedIndividual ;
+    rdfs:label "Attention-based Medical Image Segmentation" ;
+    mowl:h_publicationTitle "Attention-based Medical Image Segmentation" ;
+    mowl:h_publicationYear "2023"^^xsd:gYear ;
+    mowl:h_venue "MICCAI" .
+
+iiith:Publication_Computational_Seismology_using_Deep_Learning a mowl:h_Publication,
+        owl:NamedIndividual ;
+    rdfs:label "Computational Seismology using Deep Learning" ;
+    mowl:h_publicationTitle "Computational Seismology using Deep Learning" ;
+    mowl:h_publicationYear "2023"^^xsd:gYear ;
+    mowl:h_venue "Geophysical Journal International" .
+
+iiith:Publication_Deep_Reinforcement_Learning_for_Autonomous_Navigation a mowl:h_Publication,
+        owl:NamedIndividual ;
+    rdfs:label "Deep Reinforcement Learning for Autonomous Navigation" ;
+    mowl:h_publicationTitle "Deep Reinforcement Learning for Autonomous Navigation" ;
+    mowl:h_publicationYear "2022"^^xsd:gYear ;
+    mowl:h_venue "ICRA" .
+
+iiith:Publication_Efficient_Transformers_for_Edge_Deployment a mowl:h_Publication,
+        owl:NamedIndividual ;
+    rdfs:label "Efficient Transformers for Edge Deployment" ;
+    mowl:h_publicationTitle "Efficient Transformers for Edge Deployment" ;
+    mowl:h_publicationYear "2023"^^xsd:gYear ;
+    mowl:h_venue "NeurIPS" .
+
+iiith:Publication_Graph_Neural_Networks_for_Drug_Discovery a mowl:h_Publication,
+        owl:NamedIndividual ;
+    rdfs:label "Graph Neural Networks for Drug Discovery" ;
+    mowl:h_publicationTitle "Graph Neural Networks for Drug Discovery" ;
+    mowl:h_publicationYear "2023"^^xsd:gYear ;
+    mowl:h_venue "Nature Machine Intelligence" .
+
+iiith:Publication_Robot_Manipulation_in_Cluttered_Environments a mowl:h_Publication,
+        owl:NamedIndividual ;
+    rdfs:label "Robot Manipulation in Cluttered Environments" ;
+    mowl:h_publicationTitle "Robot Manipulation in Cluttered Environments" ;
+    mowl:h_publicationYear "2023"^^xsd:gYear ;
+    mowl:h_venue "RSS" .
+
+iiith:Publication_Scene_Graph_Generation_using_Visual_Transformers a mowl:h_Publication,
+        owl:NamedIndividual ;
+    rdfs:label "Scene Graph Generation using Visual Transformers" ;
+    mowl:h_publicationTitle "Scene Graph Generation using Visual Transformers" ;
+    mowl:h_publicationYear "2023"^^xsd:gYear ;
+    mowl:h_venue "CVPR" .
+
+iiith:Recruiter_Adobe a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Adobe" ;
+    mowl:h_industry "Technology" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Adobe" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Amazon a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Amazon" ;
+    mowl:h_industry "Technology" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Amazon" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Apple a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Apple" ;
+    mowl:h_industry "Technology" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Apple" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Atlassian a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Atlassian" ;
+    mowl:h_industry "Technology" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Atlassian" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Boston_Consulting_Group a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Boston Consulting Group" ;
+    mowl:h_industry "Consulting" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Boston Consulting Group" ;
+    mowl:h_recruiterType "Service" .
+
+iiith:Recruiter_Cisco a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Cisco" ;
+    mowl:h_industry "Networking" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Cisco" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Cohesity a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Cohesity" ;
+    mowl:h_industry "Cloud Computing" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Cohesity" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_DE_Shaw a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "DE Shaw" ;
+    mowl:h_industry "Quantitative Trading" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "DE Shaw" ;
+    mowl:h_recruiterType "Finance" .
+
+iiith:Recruiter_Deloitte a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Deloitte" ;
+    mowl:h_industry "Consulting" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Deloitte" ;
+    mowl:h_recruiterType "Service" .
+
+iiith:Recruiter_Flipkart a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Flipkart" ;
+    mowl:h_industry "E-Commerce" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Flipkart" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Goldman_Sachs a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Goldman Sachs" ;
+    mowl:h_industry "Banking and Finance" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Goldman Sachs" ;
+    mowl:h_recruiterType "Finance" .
+
+iiith:Recruiter_Google a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Google" ;
+    mowl:h_industry "Technology" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Google" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_IBM_Research a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "IBM Research" ;
+    mowl:h_industry "Technology" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "IBM Research" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Infosys a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Infosys" ;
+    mowl:h_industry "IT Services" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Infosys" ;
+    mowl:h_recruiterType "Service" .
+
+iiith:Recruiter_Intel a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Intel" ;
+    mowl:h_industry "Semiconductors" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Intel" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_McKinsey a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "McKinsey" ;
+    mowl:h_industry "Consulting" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "McKinsey" ;
+    mowl:h_recruiterType "Service" .
+
+iiith:Recruiter_Media_net a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Media.net" ;
+    mowl:h_industry "AdTech" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Media.net" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Meta a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Meta" ;
+    mowl:h_industry "Technology" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Meta" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Microsoft a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Microsoft" ;
+    mowl:h_industry "Technology" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Microsoft" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Morgan_Stanley a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Morgan Stanley" ;
+    mowl:h_industry "Banking and Finance" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Morgan Stanley" ;
+    mowl:h_recruiterType "Finance" .
+
+iiith:Recruiter_Myntra a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Myntra" ;
+    mowl:h_industry "E-Commerce" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Myntra" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_NVIDIA a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "NVIDIA" ;
+    mowl:h_industry "Semiconductors" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "NVIDIA" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Nutanix a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Nutanix" ;
+    mowl:h_industry "Cloud Computing" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Nutanix" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Oracle a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Oracle" ;
+    mowl:h_industry "Technology" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Oracle" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_PayPal a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "PayPal" ;
+    mowl:h_industry "FinTech" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "PayPal" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_PhonePe a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "PhonePe" ;
+    mowl:h_industry "FinTech" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "PhonePe" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Qualcomm a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Qualcomm" ;
+    mowl:h_industry "Semiconductors" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Qualcomm" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Razorpay a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Razorpay" ;
+    mowl:h_industry "FinTech" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Razorpay" ;
+    mowl:h_recruiterType "Startup" .
+
+iiith:Recruiter_SAP_Labs a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "SAP Labs" ;
+    mowl:h_industry "Technology" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "SAP Labs" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Salesforce a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Salesforce" ;
+    mowl:h_industry "Technology" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Salesforce" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Samsung_R_D a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Samsung R&D" ;
+    mowl:h_industry "Electronics" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Samsung R&D" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_ServiceNow a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "ServiceNow" ;
+    mowl:h_industry "Technology" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "ServiceNow" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Sprinklr a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Sprinklr" ;
+    mowl:h_industry "Technology" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Sprinklr" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Swiggy a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Swiggy" ;
+    mowl:h_industry "FoodTech" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Swiggy" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_TCS_Research a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "TCS Research" ;
+    mowl:h_industry "IT Services" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "TCS Research" ;
+    mowl:h_recruiterType "Service" .
+
+iiith:Recruiter_ThoughtSpot a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "ThoughtSpot" ;
+    mowl:h_industry "Analytics" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "ThoughtSpot" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Tower_Research_Capital a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Tower Research Capital" ;
+    mowl:h_industry "Quantitative Trading" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Tower Research Capital" ;
+    mowl:h_recruiterType "Finance" .
+
+iiith:Recruiter_Uber a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Uber" ;
+    mowl:h_industry "Technology" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Uber" ;
+    mowl:h_recruiterType "Product" .
+
+iiith:Recruiter_Wipro a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Wipro" ;
+    mowl:h_industry "IT Services" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Wipro" ;
+    mowl:h_recruiterType "Service" .
+
+iiith:Recruiter_Zomato a mowl:h_Recruiter,
+        owl:NamedIndividual ;
+    rdfs:label "Zomato" ;
+    mowl:h_industry "FoodTech" ;
+    mowl:h_recruitedFrom iiith:IIIT_Hyderabad ;
+    mowl:h_recruiterName "Zomato" ;
+    mowl:h_recruiterType "Product" .
 
 mowl:h_abbreviation a owl:DatatypeProperty ;
     rdfs:label "h_abbreviation" ;
     rdfs:comment "Abbreviation / short name" ;
     rdfs:range xsd:string .
 
+mowl:h_accreditationBody a owl:DatatypeProperty ;
+    rdfs:label "h_accreditationBody" ;
+    rdfs:comment "Name of the accrediting body" ;
+    rdfs:range xsd:string .
+
+mowl:h_accreditationGrade a owl:DatatypeProperty ;
+    rdfs:label "h_accreditationGrade" ;
+    rdfs:comment "Grade received" ;
+    rdfs:range xsd:string .
+
+mowl:h_accreditationScore a owl:DatatypeProperty ;
+    rdfs:label "h_accreditationScore" ;
+    rdfs:comment "Numeric score received" ;
+    rdfs:range xsd:string .
+
+mowl:h_accreditationYear a owl:DatatypeProperty ;
+    rdfs:label "h_accreditationYear" ;
+    rdfs:comment "Year of accreditation" ;
+    rdfs:range xsd:gYear .
+
+mowl:h_accreditedBy a owl:ObjectProperty ;
+    rdfs:label "h_accreditedBy" ;
+    rdfs:comment "Institution is accredited by a body" ;
+    rdfs:domain mowl:h_Institution ;
+    rdfs:range mowl:h_Accreditation .
+
 mowl:h_affiliation a owl:DatatypeProperty ;
     rdfs:label "h_affiliation" ;
     rdfs:comment "Affiliation details" ;
+    rdfs:range xsd:string .
+
+mowl:h_authored a owl:ObjectProperty ;
+    rdfs:label "h_authored" ;
+    rdfs:comment "Faculty authored a publication" ;
+    rdfs:domain mowl:h_Faculty ;
+    rdfs:range mowl:h_Publication .
+
+mowl:h_awardCategory a owl:DatatypeProperty ;
+    rdfs:label "h_awardCategory" ;
+    rdfs:comment "Category of the award" ;
+    rdfs:range xsd:string .
+
+mowl:h_awardName a owl:DatatypeProperty ;
+    rdfs:label "h_awardName" ;
+    rdfs:comment "Name of the award" ;
+    rdfs:range xsd:string .
+
+mowl:h_awardYear a owl:DatatypeProperty ;
+    rdfs:label "h_awardYear" ;
+    rdfs:comment "Year the award was received" ;
+    rdfs:range xsd:gYear .
+
+mowl:h_awardingBody a owl:DatatypeProperty ;
+    rdfs:label "h_awardingBody" ;
+    rdfs:comment "Organization that granted the award" ;
     rdfs:range xsd:string .
 
 mowl:h_belongsToDepartment a owl:ObjectProperty ;
@@ -260,6 +571,16 @@ mowl:h_frequency a owl:DatatypeProperty ;
     rdfs:comment "Frequency of occurrence" ;
     rdfs:range xsd:string .
 
+mowl:h_hasAverageCTC a owl:DatatypeProperty ;
+    rdfs:label "h_hasAverageCTC" ;
+    rdfs:comment "Average CTC / package" ;
+    rdfs:range xsd:string .
+
+mowl:h_hasCompaniesVisited a owl:DatatypeProperty ;
+    rdfs:label "h_hasCompaniesVisited" ;
+    rdfs:comment "Number of companies that visited for placements" ;
+    rdfs:range xsd:integer .
+
 mowl:h_hasCourse a owl:ObjectProperty ;
     rdfs:label "h_hasCourse" ;
     rdfs:comment "Department offers a course" ;
@@ -290,6 +611,38 @@ mowl:h_hasFaculty a owl:ObjectProperty ;
     rdfs:domain mowl:h_Institution ;
     rdfs:range mowl:h_Faculty .
 
+mowl:h_hasHighestCTC a owl:DatatypeProperty ;
+    rdfs:label "h_hasHighestCTC" ;
+    rdfs:comment "Highest CTC / package offered" ;
+    rdfs:range xsd:string .
+
+mowl:h_hasLab a owl:ObjectProperty ;
+    rdfs:label "h_hasLab" ;
+    rdfs:comment "Department has a research lab" ;
+    rdfs:domain mowl:h_Department ;
+    rdfs:range mowl:h_ResearchLab .
+
+mowl:h_hasMedianCTC a owl:DatatypeProperty ;
+    rdfs:label "h_hasMedianCTC" ;
+    rdfs:comment "Median CTC / package" ;
+    rdfs:range xsd:string .
+
+mowl:h_hasPlacementPercentage a owl:DatatypeProperty ;
+    rdfs:label "h_hasPlacementPercentage" ;
+    rdfs:comment "Placement percentage" ;
+    rdfs:range xsd:decimal .
+
+mowl:h_hasPlacementRecord a owl:ObjectProperty ;
+    rdfs:label "h_hasPlacementRecord" ;
+    rdfs:comment "Institution has a placement record" ;
+    rdfs:domain mowl:h_Institution ;
+    rdfs:range mowl:h_Placement .
+
+mowl:h_hasPlacementYear a owl:DatatypeProperty ;
+    rdfs:label "h_hasPlacementYear" ;
+    rdfs:comment "Year of the placement record" ;
+    rdfs:range xsd:gYear .
+
 mowl:h_hasProgram a owl:ObjectProperty ;
     rdfs:label "h_hasProgram" ;
     rdfs:comment "Institution offers a program" ;
@@ -302,11 +655,31 @@ mowl:h_hasResearchCentre a owl:ObjectProperty ;
     rdfs:domain mowl:h_Institution ;
     rdfs:range mowl:h_ResearchCentre .
 
+mowl:h_hasStudentsPlaced a owl:DatatypeProperty ;
+    rdfs:label "h_hasStudentsPlaced" ;
+    rdfs:comment "Number of students placed" ;
+    rdfs:range xsd:integer .
+
+mowl:h_hasTopDomains a owl:DatatypeProperty ;
+    rdfs:label "h_hasTopDomains" ;
+    rdfs:comment "Top hiring domains / sectors" ;
+    rdfs:range xsd:string .
+
+mowl:h_hasTotalOffers a owl:DatatypeProperty ;
+    rdfs:label "h_hasTotalOffers" ;
+    rdfs:comment "Total number of offers made" ;
+    rdfs:range xsd:integer .
+
 mowl:h_headedBy a owl:ObjectProperty ;
     rdfs:label "h_headedBy" ;
     rdfs:comment "Department is headed by a faculty member" ;
     rdfs:domain mowl:h_Department ;
     rdfs:range mowl:h_Faculty .
+
+mowl:h_industry a owl:DatatypeProperty ;
+    rdfs:label "h_industry" ;
+    rdfs:comment "Industry sector" ;
+    rdfs:range xsd:string .
 
 mowl:h_institutionName a owl:DatatypeProperty ;
     rdfs:label "h_institutionName" ;
@@ -316,6 +689,11 @@ mowl:h_institutionName a owl:DatatypeProperty ;
 mowl:h_institutionType a owl:DatatypeProperty ;
     rdfs:label "h_institutionType" ;
     rdfs:comment "Type of institution (University, Deemed, etc.)" ;
+    rdfs:range xsd:string .
+
+mowl:h_labName a owl:DatatypeProperty ;
+    rdfs:label "h_labName" ;
+    rdfs:comment "Name of the research lab" ;
     rdfs:range xsd:string .
 
 mowl:h_location a owl:DatatypeProperty ;
@@ -369,9 +747,41 @@ mowl:h_programType a owl:DatatypeProperty ;
     rdfs:comment "Type: B.Tech, M.Tech, PhD, etc." ;
     rdfs:range xsd:string .
 
+mowl:h_publicationTitle a owl:DatatypeProperty ;
+    rdfs:label "h_publicationTitle" ;
+    rdfs:comment "Title of the publication" ;
+    rdfs:range xsd:string .
+
+mowl:h_publicationYear a owl:DatatypeProperty ;
+    rdfs:label "h_publicationYear" ;
+    rdfs:comment "Year of publication" ;
+    rdfs:range xsd:gYear .
+
 mowl:h_ranking a owl:DatatypeProperty ;
     rdfs:label "h_ranking" ;
     rdfs:comment "Rankings information" ;
+    rdfs:range xsd:string .
+
+mowl:h_receivedAward a owl:ObjectProperty ;
+    rdfs:label "h_receivedAward" ;
+    rdfs:comment "Institution received an award" ;
+    rdfs:domain mowl:h_Institution ;
+    rdfs:range mowl:h_Award .
+
+mowl:h_recruitedFrom a owl:ObjectProperty ;
+    rdfs:label "h_recruitedFrom" ;
+    rdfs:comment "Company recruited from an institution" ;
+    rdfs:domain mowl:h_Recruiter ;
+    rdfs:range mowl:h_Institution .
+
+mowl:h_recruiterName a owl:DatatypeProperty ;
+    rdfs:label "h_recruiterName" ;
+    rdfs:comment "Name of the recruiting company" ;
+    rdfs:range xsd:string .
+
+mowl:h_recruiterType a owl:DatatypeProperty ;
+    rdfs:label "h_recruiterType" ;
+    rdfs:comment "Type of recruiter (Product, Service, Startup, etc.)" ;
     rdfs:range xsd:string .
 
 mowl:h_researchAreas a owl:DatatypeProperty ;
@@ -390,10 +800,143 @@ mowl:h_taughtInDepartment a owl:ObjectProperty ;
     rdfs:domain mowl:h_Course ;
     rdfs:range mowl:h_Department .
 
+mowl:h_venue a owl:DatatypeProperty ;
+    rdfs:label "h_venue" ;
+    rdfs:comment "Publication venue" ;
+    rdfs:range xsd:string .
+
 mowl:h_website a owl:DatatypeProperty ;
     rdfs:label "h_website" ;
     rdfs:comment "Official website URL" ;
     rdfs:range xsd:anyURI .
+
+iiith:Accreditation_AICTE_2023 a mowl:h_Accreditation,
+        owl:NamedIndividual ;
+    rdfs:label "AICTE Approved (2023)" ;
+    mowl:h_accreditationBody "AICTE" ;
+    mowl:h_accreditationGrade "Approved" ;
+    mowl:h_accreditationScore "N/A" ;
+    mowl:h_accreditationYear "2023"^^xsd:gYear .
+
+iiith:Accreditation_NAAC_2023 a mowl:h_Accreditation,
+        owl:NamedIndividual ;
+    rdfs:label "NAAC A++ (2023)" ;
+    mowl:h_accreditationBody "NAAC" ;
+    mowl:h_accreditationGrade "A++" ;
+    mowl:h_accreditationScore "3.67" ;
+    mowl:h_accreditationYear "2023"^^xsd:gYear .
+
+iiith:Accreditation_NBA_2022 a mowl:h_Accreditation,
+        owl:NamedIndividual ;
+    rdfs:label "NBA Accredited (2022)" ;
+    mowl:h_accreditationBody "NBA" ;
+    mowl:h_accreditationGrade "Accredited" ;
+    mowl:h_accreditationScore "Tier-1" ;
+    mowl:h_accreditationYear "2022"^^xsd:gYear .
+
+iiith:Accreditation_NIRF_Engineering_2024 a mowl:h_Accreditation,
+        owl:NamedIndividual ;
+    rdfs:label "NIRF (Engineering) Rank 15 (2024)" ;
+    mowl:h_accreditationBody "NIRF (Engineering)" ;
+    mowl:h_accreditationGrade "Rank 15" ;
+    mowl:h_accreditationScore "62.1" ;
+    mowl:h_accreditationYear "2024"^^xsd:gYear .
+
+iiith:Accreditation_NIRF_Overall_2024 a mowl:h_Accreditation,
+        owl:NamedIndividual ;
+    rdfs:label "NIRF (Overall) Rank 30 (2024)" ;
+    mowl:h_accreditationBody "NIRF (Overall)" ;
+    mowl:h_accreditationGrade "Rank 30" ;
+    mowl:h_accreditationScore "56.24" ;
+    mowl:h_accreditationYear "2024"^^xsd:gYear .
+
+iiith:Accreditation_UGC_2001 a mowl:h_Accreditation,
+        owl:NamedIndividual ;
+    rdfs:label "UGC Deemed to be University (2001)" ;
+    mowl:h_accreditationBody "UGC" ;
+    mowl:h_accreditationGrade "Deemed to be University" ;
+    mowl:h_accreditationScore "Section 3 of UGC Act" ;
+    mowl:h_accreditationYear "2001"^^xsd:gYear .
+
+iiith:Award_ACM_ICPC_Asia_Pacific_Champions a mowl:h_Award,
+        owl:NamedIndividual ;
+    rdfs:label "ACM ICPC Asia-Pacific Champions" ;
+    mowl:h_awardCategory "Programming Contest" ;
+    mowl:h_awardName "ACM ICPC Asia-Pacific Champions" ;
+    mowl:h_awardYear "2023"^^xsd:gYear ;
+    mowl:h_awardingBody "ACM" .
+
+iiith:Award_Atal_Ranking_of_Institutions_on_Innovation_Achievements_ARIIA_Band_A a mowl:h_Award,
+        owl:NamedIndividual ;
+    rdfs:label "Atal Ranking of Institutions on Innovation Achievements (ARIIA) - Band A" ;
+    mowl:h_awardCategory "Innovation" ;
+    mowl:h_awardName "Atal Ranking of Institutions on Innovation Achievements (ARIIA) - Band A" ;
+    mowl:h_awardYear "2021"^^xsd:gYear ;
+    mowl:h_awardingBody "Ministry of Education, Govt. of India" .
+
+iiith:Award_Best_Innovation_Award_Smart_India_Hackathon a mowl:h_Award,
+        owl:NamedIndividual ;
+    rdfs:label "Best Innovation Award - Smart India Hackathon" ;
+    mowl:h_awardCategory "Hackathon" ;
+    mowl:h_awardName "Best Innovation Award - Smart India Hackathon" ;
+    mowl:h_awardYear "2023"^^xsd:gYear ;
+    mowl:h_awardingBody "Ministry of Education" .
+
+iiith:Award_DST_FIST_Award a mowl:h_Award,
+        owl:NamedIndividual ;
+    rdfs:label "DST FIST Award" ;
+    mowl:h_awardCategory "Research Infrastructure" ;
+    mowl:h_awardName "DST FIST Award" ;
+    mowl:h_awardYear "2020"^^xsd:gYear ;
+    mowl:h_awardingBody "Department of Science & Technology" .
+
+iiith:Award_Google_Research_Awards a mowl:h_Award,
+        owl:NamedIndividual ;
+    rdfs:label "Google Research Awards" ;
+    mowl:h_awardCategory "Research" ;
+    mowl:h_awardName "Google Research Awards" ;
+    mowl:h_awardYear "2022"^^xsd:gYear ;
+    mowl:h_awardingBody "Google" .
+
+iiith:Award_IEEE_Best_Paper_Award_multiple_faculty a mowl:h_Award,
+        owl:NamedIndividual ;
+    rdfs:label "IEEE Best Paper Award (multiple faculty)" ;
+    mowl:h_awardCategory "Research Publication" ;
+    mowl:h_awardName "IEEE Best Paper Award (multiple faculty)" ;
+    mowl:h_awardYear "2023"^^xsd:gYear ;
+    mowl:h_awardingBody "IEEE" .
+
+iiith:Award_NASSCOM_AI_Game_Changer_Award a mowl:h_Award,
+        owl:NamedIndividual ;
+    rdfs:label "NASSCOM AI Game Changer Award" ;
+    mowl:h_awardCategory "AI/Technology" ;
+    mowl:h_awardName "NASSCOM AI Game Changer Award" ;
+    mowl:h_awardYear "2022"^^xsd:gYear ;
+    mowl:h_awardingBody "NASSCOM" .
+
+iiith:Award_NIRF_Rank_15_Engineering a mowl:h_Award,
+        owl:NamedIndividual ;
+    rdfs:label "NIRF Rank #15 (Engineering)" ;
+    mowl:h_awardCategory "Ranking" ;
+    mowl:h_awardName "NIRF Rank #15 (Engineering)" ;
+    mowl:h_awardYear "2024"^^xsd:gYear ;
+    mowl:h_awardingBody "NIRF, Ministry of Education" .
+
+iiith:Award_NIRF_Rank_30_Overall a mowl:h_Award,
+        owl:NamedIndividual ;
+    rdfs:label "NIRF Rank #30 (Overall)" ;
+    mowl:h_awardCategory "Ranking" ;
+    mowl:h_awardName "NIRF Rank #30 (Overall)" ;
+    mowl:h_awardYear "2024"^^xsd:gYear ;
+    mowl:h_awardingBody "NIRF, Ministry of Education" .
+
+iiith:Award_QS_World_University_Rankings_801_1000_Band a mowl:h_Award,
+        owl:NamedIndividual ;
+    rdfs:label "QS World University Rankings - 801-1000 Band" ;
+    mowl:h_awardCategory "International Ranking" ;
+    mowl:h_awardName "QS World University Rankings - 801-1000 Band" ;
+    mowl:h_awardYear "2024"^^xsd:gYear ;
+    mowl:h_awardingBody "QS Quacquarelli Symonds" .
 
 iiith:Centre_CCNSB a mowl:h_ResearchCentre,
         owl:NamedIndividual ;
@@ -1167,6 +1710,7 @@ iiith:Faculty_Kamal_Karlapalem a mowl:h_Faculty,
 iiith:Faculty_Kamalakar_Karlapalem a mowl:h_Faculty,
         owl:NamedIndividual ;
     rdfs:label "Kamalakar Karlapalem" ;
+    mowl:h_authored iiith:Publication_Privacy_Preserving_Machine_Learning_A_Comprehensive_Survey ;
     mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
     mowl:h_designation "Professor" ;
     mowl:h_facultyName "Kamalakar Karlapalem" ;
@@ -1210,6 +1754,7 @@ iiith:Faculty_Makarand_Tapaswi a mowl:h_Faculty,
 iiith:Faculty_Manish_Shrivastava a mowl:h_Faculty,
         owl:NamedIndividual ;
     rdfs:label "Manish Shrivastava" ;
+    mowl:h_authored iiith:Publication_Neural_Architecture_Search_for_Low_resource_Languages ;
     mowl:h_belongsToDepartment iiith:Dept_Language_Technologies_Research_Centre ;
     mowl:h_designation "Associate Professor" ;
     mowl:h_email "m.shrivastava@iiit.ac.in" ;
@@ -1351,15 +1896,6 @@ iiith:Faculty_Syed_Iqbal a mowl:h_Faculty,
     mowl:h_facultyName "Syed Iqbal" ;
     mowl:h_researchAreas "Networks, Systems" .
 
-iiith:Faculty_Vasudeva_Varma a mowl:h_Faculty,
-        owl:NamedIndividual ;
-    rdfs:label "Vasudeva Varma" ;
-    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
-    mowl:h_designation "Professor" ;
-    mowl:h_email "vv@iiit.ac.in" ;
-    mowl:h_facultyName "Vasudeva Varma" ;
-    mowl:h_researchAreas "Information Retrieval, NLP" .
-
 iiith:Faculty_Venkatesh_Choppella a mowl:h_Faculty,
         owl:NamedIndividual ;
     rdfs:label "Venkatesh Choppella" ;
@@ -1393,6 +1929,166 @@ iiith:Faculty_Viswanath_Gunturi a mowl:h_Faculty,
     mowl:h_designation "Assistant Professor" ;
     mowl:h_facultyName "Viswanath Gunturi" ;
     mowl:h_researchAreas "Spatial Databases, Graph Algorithms" .
+
+iiith:Lab_CSTAR_Smart_City_Lab a mowl:h_ResearchLab,
+        owl:NamedIndividual ;
+    rdfs:label "CSTAR Smart City Lab" ;
+    mowl:h_labName "CSTAR Smart City Lab" ;
+    mowl:h_researchFocus "Smart Transport, Urban Computing, Sustainability" .
+
+iiith:Lab_CVIT_Lab a mowl:h_ResearchLab,
+        owl:NamedIndividual ;
+    rdfs:label "CVIT Lab" ;
+    mowl:h_labName "CVIT Lab" ;
+    mowl:h_researchFocus "Computer Vision, Image Processing, Document Analysis" .
+
+iiith:Lab_Cognitive_Science_Lab a mowl:h_ResearchLab,
+        owl:NamedIndividual ;
+    rdfs:label "Cognitive Science Lab" ;
+    mowl:h_directedBy iiith:Faculty_Bapi_Raju_Surampudi ;
+    mowl:h_labName "Cognitive Science Lab" ;
+    mowl:h_researchFocus "Computational Neuroscience, Brain-Computer Interface" .
+
+iiith:Lab_Compilers_Lab a mowl:h_ResearchLab,
+        owl:NamedIndividual ;
+    rdfs:label "Compilers Lab" ;
+    mowl:h_labName "Compilers Lab" ;
+    mowl:h_researchFocus "Compiler Optimization, Program Analysis" .
+
+iiith:Lab_Data_Sciences_Lab a mowl:h_ResearchLab,
+        owl:NamedIndividual ;
+    rdfs:label "Data Sciences Lab" ;
+    mowl:h_labName "Data Sciences Lab" ;
+    mowl:h_researchFocus "Data Mining, Machine Learning, Big Data Analytics" .
+
+iiith:Lab_Information_Retrieval_Lab a mowl:h_ResearchLab,
+        owl:NamedIndividual ;
+    rdfs:label "Information Retrieval Lab" ;
+    mowl:h_directedBy iiith:Faculty_Vasudeva_Varma ;
+    mowl:h_labName "Information Retrieval Lab" ;
+    mowl:h_researchFocus "Search Engines, Text Mining, Sentiment Analysis" .
+
+iiith:Lab_LTRC_NLP_Lab a mowl:h_ResearchLab,
+        owl:NamedIndividual ;
+    rdfs:label "LTRC NLP Lab" ;
+    mowl:h_directedBy iiith:Faculty_Dipti_Misra_Sharma ;
+    mowl:h_labName "LTRC NLP Lab" ;
+    mowl:h_researchFocus "Natural Language Processing, Computational Linguistics" .
+
+iiith:Lab_Machine_Learning_Lab a mowl:h_ResearchLab,
+        owl:NamedIndividual ;
+    rdfs:label "Machine Learning Lab" ;
+    mowl:h_labName "Machine Learning Lab" ;
+    mowl:h_researchFocus "Deep Learning, Transfer Learning, Explainable AI" .
+
+iiith:Lab_Medical_Image_Analysis_Lab a mowl:h_ResearchLab,
+        owl:NamedIndividual ;
+    rdfs:label "Medical Image Analysis Lab" ;
+    mowl:h_labName "Medical Image Analysis Lab" ;
+    mowl:h_researchFocus "Medical Imaging, Retinal Image Analysis, CAD" .
+
+iiith:Lab_Robotics_Research_Center_Lab a mowl:h_ResearchLab,
+        owl:NamedIndividual ;
+    rdfs:label "Robotics Research Center Lab" ;
+    mowl:h_labName "Robotics Research Center Lab" ;
+    mowl:h_researchFocus "Autonomous Navigation, Robot Manipulation, SLAM" .
+
+iiith:Lab_SERC_Security_Lab a mowl:h_ResearchLab,
+        owl:NamedIndividual ;
+    rdfs:label "SERC Security Lab" ;
+    mowl:h_directedBy iiith:Faculty_Kannan_Srinathan ;
+    mowl:h_labName "SERC Security Lab" ;
+    mowl:h_researchFocus "Cryptography, Network Security, Secure Computation" .
+
+iiith:Lab_SPCRC_Signal_Processing_Lab a mowl:h_ResearchLab,
+        owl:NamedIndividual ;
+    rdfs:label "SPCRC Signal Processing Lab" ;
+    mowl:h_directedBy iiith:Faculty_Sachin_Chaudhari ;
+    mowl:h_labName "SPCRC Signal Processing Lab" ;
+    mowl:h_researchFocus "Signal Processing, Wireless Communications, IoT" .
+
+iiith:Lab_Spatial_Informatics_Lab a mowl:h_ResearchLab,
+        owl:NamedIndividual ;
+    rdfs:label "Spatial Informatics Lab" ;
+    mowl:h_labName "Spatial Informatics Lab" ;
+    mowl:h_researchFocus "GIS, Remote Sensing, Geospatial Analytics" .
+
+iiith:Lab_Speech_and_Language_Lab a mowl:h_ResearchLab,
+        owl:NamedIndividual ;
+    rdfs:label "Speech and Language Lab" ;
+    mowl:h_labName "Speech and Language Lab" ;
+    mowl:h_researchFocus "Speech Processing, ASR, Text-to-Speech" .
+
+iiith:Lab_Theoretical_Computer_Science_Lab a mowl:h_ResearchLab,
+        owl:NamedIndividual ;
+    rdfs:label "Theoretical Computer Science Lab" ;
+    mowl:h_labName "Theoretical Computer Science Lab" ;
+    mowl:h_researchFocus "Algorithms, Complexity Theory, Graph Theory" .
+
+iiith:Placement_2021 a mowl:h_Placement,
+        owl:NamedIndividual ;
+    rdfs:label "IIITH Placement 2021" ;
+    mowl:h_hasAverageCTC "15.2 LPA" ;
+    mowl:h_hasCompaniesVisited 250 ;
+    mowl:h_hasHighestCTC "65 LPA" ;
+    mowl:h_hasMedianCTC "13.5 LPA" ;
+    mowl:h_hasPlacementPercentage 88.0 ;
+    mowl:h_hasPlacementYear "2021"^^xsd:gYear ;
+    mowl:h_hasStudentsPlaced 410 ;
+    mowl:h_hasTopDomains "Software, Research, Analytics" ;
+    mowl:h_hasTotalOffers 480 .
+
+iiith:Placement_2022 a mowl:h_Placement,
+        owl:NamedIndividual ;
+    rdfs:label "IIITH Placement 2022" ;
+    mowl:h_hasAverageCTC "17.5 LPA" ;
+    mowl:h_hasCompaniesVisited 280 ;
+    mowl:h_hasHighestCTC "90 LPA" ;
+    mowl:h_hasMedianCTC "15.0 LPA" ;
+    mowl:h_hasPlacementPercentage 90.0 ;
+    mowl:h_hasPlacementYear "2022"^^xsd:gYear ;
+    mowl:h_hasStudentsPlaced 440 ;
+    mowl:h_hasTopDomains "Software, Data Analytics, Core Engineering" ;
+    mowl:h_hasTotalOffers 530 .
+
+iiith:Placement_2023 a mowl:h_Placement,
+        owl:NamedIndividual ;
+    rdfs:label "IIITH Placement 2023" ;
+    mowl:h_hasAverageCTC "18.9 LPA" ;
+    mowl:h_hasCompaniesVisited 310 ;
+    mowl:h_hasHighestCTC "1.0 Cr" ;
+    mowl:h_hasMedianCTC "16.2 LPA" ;
+    mowl:h_hasPlacementPercentage 91.0 ;
+    mowl:h_hasPlacementYear "2023"^^xsd:gYear ;
+    mowl:h_hasStudentsPlaced 470 ;
+    mowl:h_hasTopDomains "Software, Data Science, Core Engineering" ;
+    mowl:h_hasTotalOffers 580 .
+
+iiith:Placement_2024 a mowl:h_Placement,
+        owl:NamedIndividual ;
+    rdfs:label "IIITH Placement 2024" ;
+    mowl:h_hasAverageCTC "20.5 LPA" ;
+    mowl:h_hasCompaniesVisited 330 ;
+    mowl:h_hasHighestCTC "1.08 Cr" ;
+    mowl:h_hasMedianCTC "17.8 LPA" ;
+    mowl:h_hasPlacementPercentage 93.0 ;
+    mowl:h_hasPlacementYear "2024"^^xsd:gYear ;
+    mowl:h_hasStudentsPlaced 495 ;
+    mowl:h_hasTopDomains "Software, AI/ML, Data Science, Finance" ;
+    mowl:h_hasTotalOffers 610 .
+
+iiith:Placement_2025 a mowl:h_Placement,
+        owl:NamedIndividual ;
+    rdfs:label "IIITH Placement 2025" ;
+    mowl:h_hasAverageCTC "21.64 LPA" ;
+    mowl:h_hasCompaniesVisited 350 ;
+    mowl:h_hasHighestCTC "1.2 Cr" ;
+    mowl:h_hasMedianCTC "18.5 LPA" ;
+    mowl:h_hasPlacementPercentage 95.0 ;
+    mowl:h_hasPlacementYear "2025"^^xsd:gYear ;
+    mowl:h_hasStudentsPlaced 520 ;
+    mowl:h_hasTopDomains "Software, AI/ML, Data Science, Finance, Consulting" ;
+    mowl:h_hasTotalOffers 650 .
 
 iiith:Program_B_Tech_Hons_in_CSE a mowl:h_Program,
         owl:NamedIndividual ;
@@ -1574,14 +2270,54 @@ iiith:Program_PhD_in_Mathematics a mowl:h_Program,
     mowl:h_programName "PhD in Mathematics" ;
     mowl:h_programType "PhD" .
 
-iiith:Faculty_Bapi_Raju_Surampudi a mowl:h_Faculty,
+iiith:Publication_Federated_Learning_for_IoT_Systems a mowl:h_Publication,
         owl:NamedIndividual ;
-    rdfs:label "Bapi Raju Surampudi" ;
-    mowl:h_belongsToDepartment iiith:Dept_Cognitive_Science ;
-    mowl:h_designation "Professor" ;
-    mowl:h_email "raju.bapi@iiit.ac.in" ;
-    mowl:h_facultyName "Bapi Raju Surampudi" ;
-    mowl:h_researchAreas "Computational Neuroscience, Machine Learning" .
+    rdfs:label "Federated Learning for IoT Systems" ;
+    mowl:h_publicationTitle "Federated Learning for IoT Systems" ;
+    mowl:h_publicationYear "2022"^^xsd:gYear ;
+    mowl:h_venue "IEEE IoT Journal" .
+
+iiith:Publication_IndicNLP_Suite_A_Multilingual_NLP_Toolkit_for_Indian_Languages a mowl:h_Publication,
+        owl:NamedIndividual ;
+    rdfs:label "IndicNLP Suite: A Multilingual NLP Toolkit for Indian Languages" ;
+    mowl:h_publicationTitle "IndicNLP Suite: A Multilingual NLP Toolkit for Indian Languages" ;
+    mowl:h_publicationYear "2023"^^xsd:gYear ;
+    mowl:h_venue "ACL" .
+
+iiith:Publication_Multilingual_Hate_Speech_Detection_on_Social_Media a mowl:h_Publication,
+        owl:NamedIndividual ;
+    rdfs:label "Multilingual Hate Speech Detection on Social Media" ;
+    mowl:h_publicationTitle "Multilingual Hate Speech Detection on Social Media" ;
+    mowl:h_publicationYear "2022"^^xsd:gYear ;
+    mowl:h_venue "AAAI" .
+
+iiith:Publication_Neural_Architecture_Search_for_Low_resource_Languages a mowl:h_Publication,
+        owl:NamedIndividual ;
+    rdfs:label "Neural Architecture Search for Low-resource Languages" ;
+    mowl:h_publicationTitle "Neural Architecture Search for Low-resource Languages" ;
+    mowl:h_publicationYear "2022"^^xsd:gYear ;
+    mowl:h_venue "EMNLP" .
+
+iiith:Publication_Privacy_Preserving_Machine_Learning_A_Comprehensive_Survey a mowl:h_Publication,
+        owl:NamedIndividual ;
+    rdfs:label "Privacy-Preserving Machine Learning: A Comprehensive Survey" ;
+    mowl:h_publicationTitle "Privacy-Preserving Machine Learning: A Comprehensive Survey" ;
+    mowl:h_publicationYear "2022"^^xsd:gYear ;
+    mowl:h_venue "ACM Computing Surveys" .
+
+iiith:Publication_Secure_Computation_over_Cloud_Platforms a mowl:h_Publication,
+        owl:NamedIndividual ;
+    rdfs:label "Secure Computation over Cloud Platforms" ;
+    mowl:h_publicationTitle "Secure Computation over Cloud Platforms" ;
+    mowl:h_publicationYear "2023"^^xsd:gYear ;
+    mowl:h_venue "IEEE S&P" .
+
+iiith:Publication_Statistical_Machine_Translation_for_Indian_Languages a mowl:h_Publication,
+        owl:NamedIndividual ;
+    rdfs:label "Statistical Machine Translation for Indian Languages" ;
+    mowl:h_publicationTitle "Statistical Machine Translation for Indian Languages" ;
+    mowl:h_publicationYear "2022"^^xsd:gYear ;
+    mowl:h_venue "COLING" .
 
 iiith:Faculty_C_V_Jawahar a mowl:h_Faculty,
         owl:NamedIndividual ;
@@ -1610,14 +2346,16 @@ iiith:Faculty_Ponnurangam_Kumaraguru a mowl:h_Faculty,
     mowl:h_facultyName "Ponnurangam Kumaraguru" ;
     mowl:h_researchAreas "Privacy, Security, Social Computing" .
 
-iiith:Faculty_Sachin_Chaudhari a mowl:h_Faculty,
+iiith:Faculty_Vasudeva_Varma a mowl:h_Faculty,
         owl:NamedIndividual ;
-    rdfs:label "Sachin Chaudhari" ;
-    mowl:h_belongsToDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
-    mowl:h_designation "Associate Professor" ;
-    mowl:h_email "sachin.chaudhari@iiit.ac.in" ;
-    mowl:h_facultyName "Sachin Chaudhari" ;
-    mowl:h_researchAreas "Wireless Communications, Signal Processing" .
+    rdfs:label "Vasudeva Varma" ;
+    mowl:h_authored iiith:Publication_IndicNLP_Suite_A_Multilingual_NLP_Toolkit_for_Indian_Languages,
+        iiith:Publication_Multilingual_Hate_Speech_Detection_on_Social_Media ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "vv@iiit.ac.in" ;
+    mowl:h_facultyName "Vasudeva Varma" ;
+    mowl:h_researchAreas "Information Retrieval, NLP" .
 
 iiith:Faculty_Vikram_Pudi a mowl:h_Faculty,
         owl:NamedIndividual ;
@@ -1628,23 +2366,14 @@ iiith:Faculty_Vikram_Pudi a mowl:h_Faculty,
     mowl:h_facultyName "Vikram Pudi" ;
     mowl:h_researchAreas "Data Mining, Databases" .
 
-iiith:Faculty_Dipti_Misra_Sharma a mowl:h_Faculty,
+iiith:Faculty_Bapi_Raju_Surampudi a mowl:h_Faculty,
         owl:NamedIndividual ;
-    rdfs:label "Dipti Misra Sharma" ;
-    mowl:h_belongsToDepartment iiith:Dept_Language_Technologies_Research_Centre ;
+    rdfs:label "Bapi Raju Surampudi" ;
+    mowl:h_belongsToDepartment iiith:Dept_Cognitive_Science ;
     mowl:h_designation "Professor" ;
-    mowl:h_email "dipti@iiit.ac.in" ;
-    mowl:h_facultyName "Dipti Misra Sharma" ;
-    mowl:h_researchAreas "NLP, Computational Linguistics" .
-
-iiith:Faculty_Kannan_Srinathan a mowl:h_Faculty,
-        owl:NamedIndividual ;
-    rdfs:label "Kannan Srinathan" ;
-    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
-    mowl:h_designation "Professor" ;
-    mowl:h_email "srinathan@iiit.ac.in" ;
-    mowl:h_facultyName "Kannan Srinathan" ;
-    mowl:h_researchAreas "Cryptography, Distributed Computing" .
+    mowl:h_email "raju.bapi@iiit.ac.in" ;
+    mowl:h_facultyName "Bapi Raju Surampudi" ;
+    mowl:h_researchAreas "Computational Neuroscience, Machine Learning" .
 
 iiith:Faculty_P_J_Narayanan a mowl:h_Faculty,
         owl:NamedIndividual ;
@@ -1655,6 +2384,16 @@ iiith:Faculty_P_J_Narayanan a mowl:h_Faculty,
     mowl:h_facultyName "P J Narayanan" ;
     mowl:h_researchAreas "Computer Vision, GPU Computing" .
 
+iiith:Faculty_Sachin_Chaudhari a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Sachin Chaudhari" ;
+    mowl:h_authored iiith:Publication_Federated_Learning_for_IoT_Systems ;
+    mowl:h_belongsToDepartment iiith:Dept_Electronics_and_Communication_Engineering ;
+    mowl:h_designation "Associate Professor" ;
+    mowl:h_email "sachin.chaudhari@iiit.ac.in" ;
+    mowl:h_facultyName "Sachin Chaudhari" ;
+    mowl:h_researchAreas "Wireless Communications, Signal Processing" .
+
 iiith:Dept_Exact_Humanities a mowl:h_Department,
         owl:NamedIndividual ;
     rdfs:label "Exact Humanities" ;
@@ -1664,6 +2403,26 @@ iiith:Dept_Exact_Humanities a mowl:h_Department,
     mowl:h_departmentURL "https://www.iiit.ac.in/"^^xsd:anyURI ;
     mowl:h_hasCourse iiith:Course_HS1_101_Introduction_to_Humanities .
 
+iiith:Faculty_Dipti_Misra_Sharma a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Dipti Misra Sharma" ;
+    mowl:h_authored iiith:Publication_Statistical_Machine_Translation_for_Indian_Languages ;
+    mowl:h_belongsToDepartment iiith:Dept_Language_Technologies_Research_Centre ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "dipti@iiit.ac.in" ;
+    mowl:h_facultyName "Dipti Misra Sharma" ;
+    mowl:h_researchAreas "NLP, Computational Linguistics" .
+
+iiith:Faculty_Kannan_Srinathan a mowl:h_Faculty,
+        owl:NamedIndividual ;
+    rdfs:label "Kannan Srinathan" ;
+    mowl:h_authored iiith:Publication_Secure_Computation_over_Cloud_Platforms ;
+    mowl:h_belongsToDepartment iiith:Dept_Computer_Science_and_Engineering ;
+    mowl:h_designation "Professor" ;
+    mowl:h_email "srinathan@iiit.ac.in" ;
+    mowl:h_facultyName "Kannan Srinathan" ;
+    mowl:h_researchAreas "Cryptography, Distributed Computing" .
+
 iiith:Dept_Language_Technologies_Research_Centre a mowl:h_Department,
         owl:NamedIndividual ;
     rdfs:label "Language Technologies Research Centre" ;
@@ -1672,6 +2431,10 @@ iiith:Dept_Language_Technologies_Research_Centre a mowl:h_Department,
     mowl:h_departmentName "Language Technologies Research Centre" ;
     mowl:h_departmentURL "https://ltrc.iiit.ac.in/"^^xsd:anyURI ;
     mowl:h_headedBy iiith:Faculty_Dipti_Misra_Sharma .
+
+mowl:h_Placement a owl:Class ;
+    rdfs:label "h_Placement" ;
+    rdfs:comment "Placement record for a particular year" .
 
 iiith:Dept_Cognitive_Science a mowl:h_Department,
         owl:NamedIndividual ;
@@ -1683,6 +2446,10 @@ iiith:Dept_Cognitive_Science a mowl:h_Department,
     mowl:h_hasCourse iiith:Course_CG1_101_Introduction_to_Cognitive_Science,
         iiith:Course_CG2_201_Computational_Neuroscience ;
     mowl:h_headedBy iiith:Faculty_Bapi_Raju_Surampudi .
+
+mowl:h_Accreditation a owl:Class ;
+    rdfs:label "h_Accreditation" ;
+    rdfs:comment "An accreditation granted by an accrediting body" .
 
 mowl:h_Event a owl:Class ;
     rdfs:label "h_Event" ;
@@ -1704,6 +2471,10 @@ mowl:h_Facility a owl:Class ;
     rdfs:label "h_Facility" ;
     rdfs:comment "A facility / infrastructure available at the institution" .
 
+mowl:h_Award a owl:Class ;
+    rdfs:label "h_Award" ;
+    rdfs:comment "An award or recognition received" .
+
 mowl:h_Institution a owl:Class ;
     rdfs:label "h_Institution" ;
     rdfs:comment "An educational institution" .
@@ -1712,9 +2483,17 @@ mowl:h_Department a owl:Class ;
     rdfs:label "h_Department" ;
     rdfs:comment "An academic department within an institution" .
 
+mowl:h_Publication a owl:Class ;
+    rdfs:label "h_Publication" ;
+    rdfs:comment "A research publication" .
+
 mowl:h_ResearchCentre a owl:Class ;
     rdfs:label "h_ResearchCentre" ;
     rdfs:comment "A research centre or lab within the institution" .
+
+mowl:h_ResearchLab a owl:Class ;
+    rdfs:label "h_ResearchLab" ;
+    rdfs:comment "A research laboratory within a department" .
 
 mowl:h_Program a owl:Class ;
     rdfs:label "h_Program" ;
@@ -1739,6 +2518,163 @@ iiith:Dept_Electronics_and_Communication_Engineering a mowl:h_Department,
         iiith:Course_EC7_401_IoT_Systems_Design,
         iiith:Course_EC7_501_5G_and_Beyond ;
     mowl:h_headedBy iiith:Faculty_Sachin_Chaudhari .
+
+iiith:IIIT_Hyderabad a mowl:h_Institution,
+        owl:NamedIndividual ;
+    rdfs:label "International Institute of Information Technology, Hyderabad" ;
+    mowl:h_abbreviation "IIIT-H" ;
+    mowl:h_accreditedBy iiith:Accreditation_AICTE_2023,
+        iiith:Accreditation_NAAC_2023,
+        iiith:Accreditation_NBA_2022,
+        iiith:Accreditation_NIRF_Engineering_2024,
+        iiith:Accreditation_NIRF_Overall_2024,
+        iiith:Accreditation_UGC_2001 ;
+    mowl:h_affiliation "Deemed to be University (under Section 3 of UGC Act 1956)" ;
+    mowl:h_campusArea "66 acres" ;
+    mowl:h_directorOf iiith:Faculty_P_J_Narayanan ;
+    mowl:h_establishedYear "1998"^^xsd:gYear ;
+    mowl:h_hasDepartment iiith:Dept_Center_for_VLSI_and_Embedded_Systems_Technology,
+        iiith:Dept_Cognitive_Science,
+        iiith:Dept_Computer_Science_and_Engineering,
+        iiith:Dept_Electronics_and_Communication_Engineering,
+        iiith:Dept_Exact_Humanities,
+        iiith:Dept_Language_Technologies_Research_Centre,
+        iiith:Dept_Mathematics ;
+    mowl:h_hasEvent iiith:Event_E_Summit,
+        iiith:Event_Felicity,
+        iiith:Event_Freshman_Orientation,
+        iiith:Event_Placement_Drive,
+        iiith:Event_R_D_Showcase,
+        iiith:Event_Tech_Talks_Series ;
+    mowl:h_hasFacility iiith:Facility_CIE_Centre_for_Innovation_and_Entrepreneurship,
+        iiith:Facility_Central_Library,
+        iiith:Facility_Health_Centre,
+        iiith:Facility_Himalaya_Building,
+        iiith:Facility_Sports_Complex,
+        iiith:Facility_T_Hub_nearby,
+        iiith:Facility_Vindhya_Building ;
+    mowl:h_hasFaculty iiith:Faculty_Abhijit_Sen,
+        iiith:Faculty_Aftab_M_Hussain,
+        iiith:Faculty_Anoop_M_Namboodiri,
+        iiith:Faculty_Avinash_Sharma,
+        iiith:Faculty_Bapi_Raju_Surampudi,
+        iiith:Faculty_C_V_Jawahar,
+        iiith:Faculty_Charu_Sharma,
+        iiith:Faculty_Dinesh_Babu_Jayagopi,
+        iiith:Faculty_Dipti_Misra_Sharma,
+        iiith:Faculty_Girish_Varma,
+        iiith:Faculty_Indranil_Chakrabarty,
+        iiith:Faculty_K_Sri_Rama_Murthy,
+        iiith:Faculty_Kamal_Karlapalem,
+        iiith:Faculty_Kamalakar_Karlapalem,
+        iiith:Faculty_Kannan_Srinathan,
+        iiith:Faculty_Kavita_Vemuri,
+        iiith:Faculty_Kiran_Kumar_Kuchi,
+        iiith:Faculty_Linga_Reddy_Cenkeramaddi,
+        iiith:Faculty_Makarand_Tapaswi,
+        iiith:Faculty_Manish_Shrivastava,
+        iiith:Faculty_Manohar_Kaul,
+        iiith:Faculty_Mohammed_Abdul_Qadeer,
+        iiith:Faculty_Nita_Parekh,
+        iiith:Faculty_P_J_Narayanan,
+        iiith:Faculty_Pavan_Kumar_Anasosalu,
+        iiith:Faculty_Ponnurangam_Kumaraguru,
+        iiith:Faculty_Praveen_Paruchuri,
+        iiith:Faculty_Radhika_Mamidi,
+        iiith:Faculty_Raj_Reddy,
+        iiith:Faculty_Ramesh_Loganathan,
+        iiith:Faculty_Renu_John,
+        iiith:Faculty_Sachin_Chaudhari,
+        iiith:Faculty_Sachin_Lodha,
+        iiith:Faculty_Saikrishna_Rajagopal,
+        iiith:Faculty_Santosh_Kumar_Vishvakarma,
+        iiith:Faculty_Shourya_Roy,
+        iiith:Faculty_Shreyas_Sen,
+        iiith:Faculty_Srijith_P_K,
+        iiith:Faculty_Suresh_Purini,
+        iiith:Faculty_Syed_Iqbal,
+        iiith:Faculty_Vasudeva_Varma,
+        iiith:Faculty_Venkatesh_Choppella,
+        iiith:Faculty_Vikram_Pudi,
+        iiith:Faculty_Vineet_Gandhi,
+        iiith:Faculty_Vishal_Patel,
+        iiith:Faculty_Viswanath_Gunturi ;
+    mowl:h_hasLab iiith:Lab_CSTAR_Smart_City_Lab,
+        iiith:Lab_CVIT_Lab,
+        iiith:Lab_Cognitive_Science_Lab,
+        iiith:Lab_Compilers_Lab,
+        iiith:Lab_Data_Sciences_Lab,
+        iiith:Lab_Information_Retrieval_Lab,
+        iiith:Lab_LTRC_NLP_Lab,
+        iiith:Lab_Machine_Learning_Lab,
+        iiith:Lab_Medical_Image_Analysis_Lab,
+        iiith:Lab_Robotics_Research_Center_Lab,
+        iiith:Lab_SERC_Security_Lab,
+        iiith:Lab_SPCRC_Signal_Processing_Lab,
+        iiith:Lab_Spatial_Informatics_Lab,
+        iiith:Lab_Speech_and_Language_Lab,
+        iiith:Lab_Theoretical_Computer_Science_Lab ;
+    mowl:h_hasPlacementRecord iiith:Placement_2021,
+        iiith:Placement_2022,
+        iiith:Placement_2023,
+        iiith:Placement_2024,
+        iiith:Placement_2025 ;
+    mowl:h_hasProgram iiith:Program_B_Tech_Hons_in_CSE,
+        iiith:Program_B_Tech_Hons_in_ECE,
+        iiith:Program_B_Tech_MS_Dual_Degree_in_CSE,
+        iiith:Program_B_Tech_MS_Dual_Degree_in_ECE,
+        iiith:Program_B_Tech_in_Computer_Science_and_Engineering,
+        iiith:Program_B_Tech_in_Electronics_and_Communication_Engineering,
+        iiith:Program_MS_by_Research_in_Cognitive_Science,
+        iiith:Program_MS_by_Research_in_Computational_Linguistics,
+        iiith:Program_MS_by_Research_in_Computer_Science,
+        iiith:Program_MS_by_Research_in_Electronics_and_Communication,
+        iiith:Program_MS_by_Research_in_Exact_Humanities,
+        iiith:Program_M_Tech_in_Computer_Science_PGSSP_CEEP,
+        iiith:Program_M_Tech_in_Computer_Science_and_Engineering,
+        iiith:Program_M_Tech_in_Electronics_and_Communication_Engineering,
+        iiith:Program_PhD_in_Cognitive_Science,
+        iiith:Program_PhD_in_Computational_Linguistics,
+        iiith:Program_PhD_in_Computer_Science_and_Engineering,
+        iiith:Program_PhD_in_Electronics_and_Communication_Engineering,
+        iiith:Program_PhD_in_Exact_Humanities,
+        iiith:Program_PhD_in_Mathematics ;
+    mowl:h_hasResearchCentre iiith:Centre_CCNSB,
+        iiith:Centre_CDE,
+        iiith:Centre_CSTAR,
+        iiith:Centre_CVEST,
+        iiith:Centre_CVIT,
+        iiith:Centre_IIIT_H,
+        iiith:Centre_KCIS,
+        iiith:Centre_LTRC,
+        iiith:Centre_MLL,
+        iiith:Centre_PreCog,
+        iiith:Centre_RRC,
+        iiith:Centre_SCRC,
+        iiith:Centre_SERC,
+        iiith:Centre_SPCRC ;
+    mowl:h_institutionName "International Institute of Information Technology, Hyderabad" ;
+    mowl:h_institutionType "Deemed University" ;
+    mowl:h_location "Gachibowli, Hyderabad, Telangana, India" ;
+    mowl:h_motto "Seek the truth and the truth shall set you free" ;
+    mowl:h_phone "+91-40-6653-1000" ;
+    mowl:h_pincode "500032" ;
+    mowl:h_ranking "Among top engineering institutes in India (NIRF)" ;
+    mowl:h_receivedAward iiith:Award_ACM_ICPC_Asia_Pacific_Champions,
+        iiith:Award_Atal_Ranking_of_Institutions_on_Innovation_Achievements_ARIIA_Band_A,
+        iiith:Award_Best_Innovation_Award_Smart_India_Hackathon,
+        iiith:Award_DST_FIST_Award,
+        iiith:Award_Google_Research_Awards,
+        iiith:Award_IEEE_Best_Paper_Award_multiple_faculty,
+        iiith:Award_NASSCOM_AI_Game_Changer_Award,
+        iiith:Award_NIRF_Rank_15_Engineering,
+        iiith:Award_NIRF_Rank_30_Overall,
+        iiith:Award_QS_World_University_Rankings_801_1000_Band ;
+    mowl:h_website "https://www.iiit.ac.in"^^xsd:anyURI .
+
+mowl:h_Recruiter a owl:Class ;
+    rdfs:label "h_Recruiter" ;
+    rdfs:comment "A company that recruits from the institution" .
 
 mowl:h_Course a owl:Class ;
     rdfs:label "h_Course" ;
